@@ -1,0 +1,1371 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f1623">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAQAElEQVR4AexdCTxU3fs3iLFHSIVQWqTSQnu9pU1JUqEiKkkqobSpkFTaFy2KinaSFIm0a6fyokKhXZLd2Pk//bwf/5k7gzsz946ZO3c+x3XOc5/znOf5nu+cu517RlRBtQeZSAQ4RkBUhPyQCHCBAEkgLsAjq4qIkAQiWcAVAiSBuIKPrEwSiOQAVwiQBOIKPrIyxwQioSMR+IsASaC/KJB/HCNAEohj6MiKfxEgCfQXBfKPYwRIAnEMHVnxLwIkgf6iQP5xjABJII6hIyv+RYD3BPrbKvlHGARIAhGmK9snEJJA7YM7YVolCUSYrmyfQEgCtQ/uhGmVJBBhurJ9AiEJ1D64E6ZVASIQYTAnVCAkgQjVnbwPhiQQ7zEnVIsCQyCqvJKGwRg947lDZi8fs3jL1DWHzH3OLzgctzQkedW1jwKawHkIAQKZ4n4IgoLQ+k6YA2FCsILCMn4nkKqOvpHVKsvdkQ5nXphvPWO8YufIBWsMTO10R03X6D9cSb0HVU5BULBm9hOchxAgkF6jp0NQENrElbsgTAh27q4Iw7krlLX6ivD3hx8JJCYhqW1oPN5p+6KgJ1Z7rw+zWt25Z38KhcLfSGLpHYVCUes1cPg8t3n7b9qfShy/zFdryHiABcs2MLLFXwQCjGAYXxz83HRjoP5ka1mlzhiFKcBm5Dqp6U+ZN8Pz1OKgZ4PNl4p1kBDhpw/fEEhUtN8kq4XH7sEwTpWRwxQighijysqPWrje9ujdvhNmi1D4ZTzmCwJpGxrbHLo9Ybkfu0NOTWVF8Y/PeRlvBTSB8xACWwSXU+4ycaX/goOxAJoIH3zamUBd+gyZuyvCdGOgYjed1tGoppV/efM4OSLwcbBf3H63yC0251ZMurR6WpT3wrh9qwU0gfMQAgQC4UBQj4P9Xkee/PI2saayonU0lDR6AmgWfpc76w5sXRPvve1GoEYRkZE2HnN2XIGzxZaCrK+rhaHl9fWgmJ3LL7vPuH98c1rcxewX8XkfXpf++tpQW9NSRcGSQyAQDgSV/SI+NfbC/WOel9xMY3YufxMVnJeZUl9X11I43foOtfSPGGbt2pICD+TtQyBxSarphhNDLJa1FGHZn7xHp3wuuU6HoSX11rmCnHciDQ0tKRNQ3tAAIf8bExq31+WS67RHQb4ASEthGlmunOoRINZOJ9ftQCAZRVVL/2s6RhNZIlJdUfoqLCBy8/ycV/fqa6pZ6giVEEDIeZkAgLwKP1pdXsYydt0RU+fuDAdgWe7FVchrAqn27G+9/2YnzV7MUcEBKz3+SsRGq3cJ4Y319cwKwiwBQN7dCbu22To9Iby+rpYZChWdfgCssrYe8y5cJTwlUM8RJnP8rkgrdGIOKSfpfuQWm6Srx2qraMx720nCd83W0MqTYHjeYpOb9IDZOQAWxiFtQ2PmXfhJeEegHsOnmHgcEWN1qH50yufRSe+KP3n4xUkkywDUw5Nej4P9mIMSl5A03RioM2wS8y6cJDwiUKfuvSev3sccQ1111e09LnC6w7yLlLSOAFyyxe93BwCZ1aa4HlDm1UM0XhBIuqPyzK1nxSWpIoyfqrLiW/4rfmWlMIrJEloEfn5IBgDhsgNRAaA22xJMlVdCyPEo4k4gUXEJYI+MogrC+7L879F+jkXfPiLkZJEtBADA6B3LypmO/nBFZuYZBOCzZY0DZdwJNNltv7JWHxHGT1nBz5hdyysKfzGKyRInCJT//hGz0wkgRVTurDtg0qrdCCHmRXwJZGTlArcoEE7XVlfePbyuurwEISeLHCNQVVp098h65gvYXmNMh85ZwbFZNBVxJJCytt4wKxeEE40NDfePbS7J+4KQE6vYDtGU/Pz84MTWxkZ4RMTQ+nDr1UoaugwiTAs4Emi8ow+zq0kRx3++T2KWkxLuEfjx7lXytUCEHYqo6DgHL4QQwyJeBNI2NFbrPQjhaPaLBLidihCSRQwRSI+79Ol5PMKgev/hmoPGIYRYFXEhELB+tP0mhIv5n9ITz+5ACMki5gg8CdlVkPsBYXbsks0iFApCiEkRFwL1mzSvY5fu9P411NU9DPRqJJ9w0YOCTx5AfnjSu6GB4WGiYlftfhMt8WgQewKJS1BHLHBH+JrxKIpW/BshJIs4IVBe8DPzcTTC+PD57uKSUggh90XsCTR0jjNVluFVm/ra6rc3znDvq5BYoHaX6WSmrr5WT/fEsL6Xx2j7Gagt6iE/WpUizkZnpdw8C7DTIwaPWgebO9JLMMmz4ROa9uDsZ+A0W4RmenxYDY31RBaEppAXKVQxNQfdnkeMujr2UvxHjaouIy7bQXagksrs7t036OseNZLW64gSoqrSwnd3IxDKBqb2CAn3RYwJ1E1/mIQ0wzsVNbTytPhL3DtKeAuyg5R6HTNSMdegiFJYBivZTVrHf1DXFb0pVDGWCghhaux5AJ9eKCkj11XPkF7CfR5jAukYIicS/Bt7vratKeLchyHoFsQVJTQ36UuotnGOQqFQOpl0U7XSQhMvwJ4edxmhqW3IeiIoQg19EWMC9Rw5lb5tuDGa+egGvYTMs0RA3bWvmJQ4y13MQpXZmtJ6DGeZzDpNkozHN6ALmvJN2x7DJzdlsNpiSSBlrb4yiqoidJ/8j2nwPaATkFkWCCiZdJUbwmKWJgvV/4ngGAeEo6A4kMEDxz+5Gf+r9N9GobOGkiaWTzawJJDOMOTw+CPtxX+Ok/9aRqDTTI2Wd7LeI9lVWtZAkfU+Rum3tOeMAhHm0wyEAltFLAmkbYQ8AfqWjvSeLeeEQZkiKQps4CBSSXVpNLW+pyK7QKeF92HQWGPWwYxA0h1VVBlfCagqKy78kiVCflpFgKolC4ekVlVY76Tq0F/tstYBaUHue8S1WGfdAYgzDVDjOGFGILXeBggnvv77DCEhi8wIUDVQDSTMFaV0ZJmFLCVfU5EdoaLTj6UmB0LMCCTF9LJO4ddMDhwStioVH0o5C7kyuxxlxcIvyI6Q7qgsgtEHMwJJM/lEKy4QIT9tIVD9ndZQxfDgs60a/+2vykZ7c7+SqSOYv+3/GWX/H3YEUkCSurL4D/v+CF0NSqNI1We0Ywk9OlU5aGvRSpAdIc30bRfh9IMZgaSYfCJHIJSdUhj7HaVms1rVt4qKlOLmYusZGtM3WZrp2966hVb2YkYgaaIQSEmpo6ZGt769dYca9B8zymjc6GGGQwbq9dEFIewSweFTlJBHy2TvTOj70YzGOrTLlVQyH8KYOovjsLAjkDzDvdSqspJGxjlNHLuIa0VFRQXjf0auXGYXsM/39vWQ98l3n9yJiLseeu3iiXPBB08e3nni0I7Qk/sjLpwAIewChfsxl0MC9/luWbNkodXYUcMwce/HsYzGerSEKEz4SUtFO/yAe3U1VTWMjyOl//+KB/ZzlTAjEOIQVsl03OXKTawrjxw2ZL3bcmDJ04RrQJ0VjguBRt011NG0o6amYjTUYI75tLWrHQMP7wBKXTxzZIO786gRQ9FUZ6lT+bGsIBrVgayutOZnMNtvY9IYByF+JBCVcWXMar6cAKSgILfZY9Xze9eDj+22t5nTtzc2T4UGDdCzWzA7KMD/RnjwAmtzlhRpU5h3KuuTR1L1z8qWNGGIyr/6+YPd04YyFsu7tFSrSQ4PxZoyTVspBczeesZsBGryrHlLobCe1NKswPuM46J5tyNDoYOBRji1rqujBQR9GHuFs0Mb7X1plsvLghtfEY/QwVs4a/7k8frX2U+NtWiPdFCrOTXi1ht4EajZdX7I6GhpRl897bbSoaOCPA/8UVVVhkOb05IFHLTVWFn/82RWusWD9/ZPslxefVqXnLHsefq8R5lOLyoz2TvR5qB1DqoQn0AG/fXOBR3soc3wlggHSLFbZbXzYjg3Z7dWk35jbWNdQXVVdhntXUkN3Gksq8NtBGlqkPMtwQk0eqQhnO4oKaKafsU5ii3UXO5gM2UiXm/0tdAmr8VEJpCWpvrh3d7S0m3ME8UPclFR0V0+6wfoIxcnwa9FHlr+rykiE2i7l4eUFPW/QNvpH5UqCW5QKHx7COIWF8ISaPbMaUMM9NmCJy094+KVqIMBwZ4+e5eu2jDTeqnh2BnjplrOs1/lun6b356Ak2cu5Xz+ypZNUNbV0Zo1g2GqOAgJkwhLIDub2Sg7qb6+/satO+NMrOYudPbdfTjwzMVrN2ITn77KzMour6Dl//7zNvVdXMLD85cjDwQETbOwd9/gm5rGMNG4zYYcF1tTKMQchIhJoJ46WvC9b7NfQaGwqGSF+5b1W3bl56OdfBJ754GlnbPbet/qarS/tdBdQx1O56E54iViEmjqJFTXPsAAhxXrHyZyMvP/dsKD1eu8q2vQcmj82JHEYw9EREwC9evLYiV8iBaRzl68+j6D81nbwDwPT7QL1owchlwtCeGMgBaJSSA1VeTsNpbdEx4Rw1KOXnjn3uOLYVFo9OEo1rtXDzSagqXDPoEEIT4VlbYJBGc/33/mcR9NWGQbLISG0t5lANXk5dBOg+feK55ZICaBOim1vYpFSSk2j5YyMj8lvU1t6jBgZNKb1KiY+KMnQzd5716w2MVonNmoiRZzbZ1dPLxfJac0qRFpS0ACwcECTQ8pd1JCo4ZGx8t3v5mlQ98hxhNNF9g6uG7Y6h8QGBJ5M+51SnpZeRu/PYjGPj/rYEMg5Nqy7RpxWQWq2eZysjJqnZHr53PmeHbul6xPOZzVFfRa2BCIr1AoLCxuQPfzhjNMePrLSHyFElbOEJBAAE1pGapByN7GUlGxfR7Ug5PESMQkUO7nb2i6R0lRIeTEXhVlzE6G0DRKMB0eEoiHyD1PeoOyNd2eOpfOHrGdZ4FSn1RDIEBMAsUnPEbE2UqxWxe1TWtXJN6J8N2yZtxobF7TaaU5gu0iJoHgAcVLNm+6wK2jOebTThza8SThGjBp+lRj/ObeE4lDxCQQ9NDlcA7XZoQTI2DSXr9Nz+9dv3r+uPcmV6vZpr10dcAmmZgRICyBYu88SEl9zxwwWxJ4KGs1e4b3Jreoy6dgZILxyXmprdFQAzExMbbsEFiZsASCPvPacQC2WCUYmeAMaZWTfUjgvuTH0VdCjvp4us2eOa1TJ1RrFWLlBr/ZITKB4CmVp88ePBCXlJQYoN/H0sJ0+9Y1ifFXQ08dmG81U1ZGGo+2+NymIBCICwiv3bjt6bOXCwOoqhoOHrBlncv92Ct+XmtRPolDZVcQlAhOIOiCazdi59mv+vr9J+RxTTACWZiZ3AgP2umzXktTHde2+Mc48QkEWL9NfWcxz/H0ubCqqmoo4pokOnQwN50cGxmyw3udgjwBJwAh0BMKAkHM5RW0PQcDp8xaeDEsqrCoBCR4p1kzpkReOjXUoD/eDbWvfWEhUBPK+fkFvv6HR020WOu54/adh3hP1umipnou+KD1bNOm1gm5xYZAFIqAvfQUc/uu24ZtRuPMXNf7xCU8Ki7BZnYiS4p4bXIz/mcUKBA8ggAADatJREFUy10EEGJDIMEFAtgDHBoxYZbNktXHTp179vI1HmSC02qsFrPiN6gJTSB2wE5+m3bkxNnFyz2ATJZ2ztv8D4ddi05Ny6DRWlwyDL15OVmZbZ5u6PUFSJMkEIvOAt5cCovy8jsATBoyxtR2ieuhY6cfJr6o4IJM+v16T5owhkVjAi4iCdR2Bya9TT0RfMFp9aahY0xXrfWKiomvrKxquxqThuOieUwygReQBGKvCxPuJ27Y6j9+unXAydCiYvZuB+jr9dbR0mSvPb7XJgnESReVlJQdDQwZaWwBNEL/ejy0BI9jYUukRBKIq94EGtk7rvmR9wulleFGRHtDniQQyq5vUe1t6jvHlRtramtb1KDboaNNHsLo4CBsls3APuV8vhSGagKkgjwv1hlm032u1MkRiCv4mitfvX6rOd9KBm4IUSgCdte+lXBglxARSF+vl6mJsd18tEvfATro08fs3Gp0C5ZpdOuC3iz/axKTQB0V5EeNGLpwvoWnx8rgY7vjb5x/n3w3/NzxPds3bVjj3FWtMx4d8/NXPhqzWK0KgqYtHugQikC7t2+8EnL0ScK1Z/cigwL8N65ZYWM9a+SwIYgvvanJBDyQlZeTa9MsPBgpKUX12nWbpvhEgVAE6qHdfYB+HyXFNl53n2sxHXP0lZQ6ttkuNPqnqBi2REqEItCjpy/R9I161y4rl9mh0USvM3PaJDTKhYUkgVjixB9XFrHxD1h6xyx0sLOGQxuznDOJrIy09ZwZf+u29Zf+PrMtFQHbT6gRKDMrG+VK8pKSEvt3bcXqvrCPp5umRjc0PR9/j42X9tEYbHcdQhEI0AyLiIYtmqQgL3vm+F7XlUvQKLekA7cGwkOPTZuC6qw8L+/3i1dolw1pqUV+kxONQGcvXM3KzkWP8rJF8x/HhS93sGH3BdPBA/sd2esDtwb0+/VG2dz9xOcoNQVIjWgEAugPBgTDFn1SVlZyWb4oMf4q3AJY5+a02NbS3HTy6JGGen10VVU6gR1N9a6DBugZ/zPS0mI6UM13y5qE6AsXTh+eOH407EWZKmiVoReuolQWIDUCEujew6dh19AeyOi7Cm4BLLKZ6+G6bKfP+lNHdkVcOPHwdhjcgYyLOnfxzJGAfb4+nu5AtTnm07p1UaOviCZ/5PiZ3C+o1k1DY41/dAhIIAB3267DSW9SIcMn6c2/70IuRvCJM9i6QUwC1dfXr1qz9dsP3F9nRtMZWR+zV3t4taEpsLuJSSDojuKSUrula/5N+wD5dkxp6Rm2ju6/Cwrb0QdcmyYsgQC1H3m/5i92OXs+HOWy0VAF2/QyOcXOaU1JSRm2ZvnKGpEJBEDDscz/wAn3jb5AJijyLBUVl+w5GGjn6A5PT3nWaLs0RHACNWEal/BoqvlC//3H83//aZLgt62qqg65EDFlpu3pc2H4tcI/loWCQAB3bW0d3GMcN9UyIDAEpxOjlNT3+w6fmmi2YNf+Y3gv2wAR8UnCiEDofpuCH2I+ejLUym7FiAmzNnnvjo69C7et2XovBxECnKrDafKJ4Asms+ys7VcGhVz+86cIocMPRQpuP4eDEYFERKrKGRa4kJDm67WVoOMjb8Z5bN5hNneJwQiT6bMXuXh4w/hx4fL12DsP4InV+4ys/PwC4FZ1dQ1k4FIcbiwl3E+MiLoFdNm8bZ+tg+vwCeZAxLkLnQ8dO91uNwnR0VNChmGyW1UZe69EttIIZgSqLCmgb4YqJ0g/QJGd++XOvccwfmzfc8R9g6+901qL+U7jTKwMRpgYjDQZZ2JlZrUUGLNqrRdQB+gCNAI+CdDllZQ8Q3fQin/TdxY3ecwIVFHE4BNVro1pgdw4TdZlCwGKmBhVlqE7KooZvu1sWUMoY0YgxAhEoVCkFBhYj2iYLPIMAcTwA+3SGL/tIOE4YUYgWjHyCpnKOGxy7CJZkUsEpOSQS6HT+PEQxuQTVR7pN5dAkNU5Q4DKdCio5MdDGJNP0gJ1Hs1Z3whELSn5v7Oa6F2tYOos+r1s5TE8hCHPy5S692LLFVIZJwQ6aeoiLFcU/xZBiDgtYkag39npCB80BhJ2aVJEpHxe1Bw0lt7DxsbG3x8xmyyFGYEqivLzGTkkp9ylY1dtetfJPO8RUNLQle7IcAj7lfVvVTlmr6dhRiCAJufVPdjSJ3IQokejXfIaBsjjQE4SsptEuPhgSaDcZKRnJIG46BpsqqoPQBIol28JlP8xtbKUYeqdsnZfScZ7oNigQlpBh4CUgpIy46UMnGkU5HL7Q470jWM5AoHd7JcJsG1OFAqlz3jyF7Wb8eB1pjcT+IgO4t4hjAmUm3wf4VO/yVaSMkRb1w0RI38WJaTl9CdZInzD4ASI0SLGBPry5nF9bQ19Ex0kpfqb2NBLyDxvEDAwWyTWQZK+LeiarylP6CXc5zEmUF1N1bu74Qi3+kywoJLPxRCg4FyU7qjSe+xMEcZPatylhjpUq8ky1muthDGBoKlnF/fXVtEg05zExDsMMlvcXCQzPEDAYOYSUXFx+oZqaGUvrxyil2CSx55A1eUlr64eQzjXc/Q0WWVCLS6JCJCvivKdNXqOmIJw6WX40eoKhlmjCAXOitgTCPx4e/N0+Z88yDQnUVGxcY7eouIdmiVkBicEAORxy3woogw9W5r/PSX6LB4tMjSDVQP1tTVPzyN/bFtZq8+YxZ4i5AdnBMY6bFFS74Fo5On53Q31dQghJkVcCASeZTy8/ucLcjk3raHj+00h4E8eQbx8kgaY2HYfPA7hDDznzkqMQQixKrJBIHabfBjkw1xliMWyrnqGzHJSwj0C6v1HGJizWHDt/kkv7o23ZAFHAn1Pe/E6CrnWE4VC+cdpm0KX7i05RMo5Q0BBTfPvqQ+FgqiefC3wV+ZbhBDDIo4EAi+fhOzMYXpE34EqbbzKnyrXERTIhAkCVHnFSa77xSUYbhuC5Y/P45+e3wMZ/JIofqabLMcdcC38mtWUb97KKXcx9TzVkZwt1IwIFxmA0XTTSRklFYSNgtwP8QfdEELMi7gTCG4qRm1bVFmCfGdDRkl1+sYT3fSHYR6SUBnUGDgKYAQwEVFXFP2O2mZfX1ONkGNexJ1A4HH5n7wbfg71tchgxCWpcCzTnzIfdMjEAQIDpi8c7+wHMCLq1lVXAXto2M2cR9inL/KCQNBe/sfU+INrIYNIFAplyOxlf+8xijHcd0eokUUEAqLiEgDaoJlLAEDErsbGxti9q/58zkDIcSrygkBNrn98Fhu7Z1Udq0EV7g+ZeZ3VYJp8KUJ+WCGgOXisufdZAE2E6QPw3t7rwjyphkkRMwHvCAQuA4fCN86lMZ0PwS4FNY0JzjumbTiuqN4TimRiiUCn7r0BovFOvnKqLH5ZobzwF8ALILOsi5OQpwSCGApy3l12n/Gb8f0NkDclFR29GVuCRi/2lFZgeJGgaa8wb6UVVcY6bJ2+KRAgYokDQArAArws9+In5DWBIJKKonz4omQzTn4FeVOCg3qP4ZMt/C4bmDuIS0o1CYV5CyAMtlg2a/tFbSNjAIclFFlPbwGklYwT0llqYi4UxdwiGoP1tTUxu5xetDw9RUxCYuA0W6u91yet3ttvsrWSpq4IBXmPFU1DgqpDocDRCq5PJ7rutdoX1X/qfPEOEixjaWxsfH75IJz3AKQsFfAWiuLdQCv2X145Er7JMv9jWks64pLUrv0Mh85ZPmNzkPW+m/84+QKmOsMmq/UZLN9ZQ7QFTFuyxrdyCATCgaAgtP4mC8Yv3269P9rU8yRcn3bTMxRnur/cHMiP98lX1s16FRbQLOF9pj0JBNHmfXh9ZZ05XJ2V5H+HYitJUlau++CxgOmYJZ5T3A/M8j1ve/SO9cEYM++QKWsOCWia6R0679AtCATCgaAgtMGzHDUHjZGUaWOBwJK8L7f8nSM8rX5/avHr1wqYGO4SxdAWx6bgwuHcCuNHp7dXlTG8ctumQUlpWcWuWmq9DQQ0dezaXUJKps0w6RUqS4seBfueWznp04t4enl75fmCQBB8Y31dSvTZEKd/Xl8Paq/DObjBz6mupib5+qnQ5eNTYkIaG+r5xFV+IVATHDWV5U9CdwUvHh530D0zMaaqoqxJLsxbACHzcTQAErzY6GmoP0DEV2jwF4GaoKmuKM18dCNu/+ogu6GR3rZvo8/CIb9pl/BsS/I+v7l5JtLLBkCIO+AKgNTQyvkwfH4kUDNMMFB/+/fZ49PbQ50nBNoYnHeZet3HPiFg/fNLB9LiLuUk3c/PeUcrZngbv7ku/2fgChycz89Oz3l1D8J5dvEAhBbpY3feZWrgAoNQZ+PEM37fUp838s3RiiWkfE0geo9raOVF3z5+TUl8fy/iVfjR+4FboncsvbLGDAb2IxY9BTEFzNYF56+snRm90xHCSbp6FEL7lvIEwuS34xR9RyDyAkMghN9kkU8QICaB+ARcYXCDJJAw9DKOMZIEwhFcYTBNEkgYehnHGEkC4QiuMJgmCSQMvYxjjCSBcARXGEyTBGLoZbLALgIkgdhFjNRnQIAkEAMcZIFdBEgCsYsYqc+AAEkgBjjIArsIkARiFzFSnwEBkkAMcJAFdhEgCcQuYqz1hVZKEkhoux6bwEkCYYOj0FohCSS0XY9N4CSBsMFRaK2QBBLarscmcJJA2OAotFZIArVz1wt68/8HAAD//8zFwZsAAAAGSURBVAMA9ve8Jj+ZIwkAAAAASUVORK5CYII=">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>SARA Room Assistant</title>
+
+<style>
+/* Layout: one device-style panel (header, scrolling view, bottom nav), dark slate surfaces copied from the SARA concept screenshot. */
+:root {
+  --bg: #000000;
+  --shell: #0f1623;
+  --shell-edge: #1c2536;
+  --card: #1d2a3e;
+  --card-edge: #26354c;
+  --field: #34425a;
+  --fg: #f4f7fb;
+  --muted: #a8b5c9;
+  --dim: #7d8aa0;
+  --blue: #7cc4ff;
+  --green: #4ade80;
+  --green-soft: #10381f;
+  --amber: #fbbf24;
+  --red: #f87171;
+  --font: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font);
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-block: 12px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+
+.shell {
+  width: 100%;
+  max-width: 960px;
+  height: 100%;
+  max-height: 560px;
+  background: var(--shell);
+  border: 1px solid var(--shell-edge);
+  border-radius: 26px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 14px 10px 14px;
+}
+.brand h1 { margin: 0; font-size: 22px; font-weight: 700; line-height: 1.15; }
+.brand p { margin: 2px 0 0; font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.status { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.pill {
+  background: var(--green-soft);
+  color: var(--green);
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.ear { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--muted); }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--dim); }
+.ear[data-s="on"] .dot { background: var(--green); animation: pulse 1.8s ease-in-out infinite; }
+.ear[data-s="wait"] .dot { background: var(--amber); }
+.ear[data-s="deny"] .dot { background: var(--red); }
+@keyframes pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(74,222,128,0.5); } 50% { box-shadow: 0 0 0 5px rgba(74,222,128,0); } }
+
+main { flex: 1; min-height: 0; overflow-y: auto; padding: 4px 14px 12px; display: flex; flex-direction: column; gap: 10px; }
+.view { display: flex; flex-direction: column; gap: 10px; }
+.card { background: var(--card); border: 1px solid var(--card-edge); border-radius: 14px; padding: 14px 14px; min-width: 0; }
+.label { font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+.big { font-size: 28px; font-weight: 700; margin: 10px 0 8px; font-variant-numeric: tabular-nums; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 6px 0; }
+.row .k { color: var(--muted); font-size: 14px; }
+.row .v { font-weight: 700; font-variant-numeric: tabular-nums; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.tile { text-align: left; background: var(--card); border: 1px solid var(--card-edge); border-radius: 14px; padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.tile svg { width: 22px; height: 22px; }
+.tile .t { font-size: 17px; font-weight: 700; }
+.tile .s { font-size: 14px; }
+.good { color: #5eead4; }
+.info { color: var(--blue); }
+.off { color: var(--dim); }
+h2 { margin: 0 0 4px; font-size: 17px; font-weight: 700; }
+.hint { margin: 0 0 10px; font-size: 12px; color: var(--muted); }
+
+.composer { display: flex; align-items: center; gap: 8px; }
+.composer input[type="text"] { flex: 1; min-width: 0; background: var(--field); border: 0; border-radius: 999px; padding: 10px 14px; font-size: 13px; color: var(--fg); }
+.composer input::placeholder { color: #c3cddc; }
+.icon-btn { background: none; border: 0; padding: 6px; border-radius: 50%; display: grid; place-items: center; }
+.icon-btn svg { width: 20px; height: 20px; }
+.icon-btn[aria-pressed="true"] { background: rgba(74,222,128,0.14); }
+.mic svg { color: var(--blue); }
+.send svg { color: var(--green); }
+.caption { min-height: 18px; margin: 8px 2px 0; font-size: 12px; color: var(--muted); font-style: italic; overflow-wrap: anywhere; }
+.reply { margin: 10px 0 0; font-size: 13px; color: var(--fg); overflow-wrap: anywhere; }
+
+nav { display: grid; grid-template-columns: repeat(5, 1fr); padding: 4px 14px 2px; }
+nav button { background: none; border: 0; padding: 10px 0; display: grid; place-items: center; gap: 3px; color: var(--muted); font-size: 10px; }
+nav button svg { width: 22px; height: 22px; }
+nav button[aria-current="page"] { color: var(--blue); }
+.note { text-align: center; font-size: 11px; color: var(--dim); padding: 4px 14px 14px; margin: 0; }
+
+.switch { width: 46px; height: 26px; border-radius: 999px; background: var(--field); border: 0; position: relative; flex: none; transition: background .2s; }
+.switch::after { content: ""; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; transition: transform .2s; }
+.switch[aria-checked="true"] { background: #22a55b; }
+.switch[aria-checked="true"]::after { transform: translateX(20px); }
+input[type="range"] { width: 100%; accent-color: var(--blue); }
+.slider-row { display: flex; flex-direction: column; gap: 4px; margin-top: 8px; }
+.slider-row .top { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.chip { background: var(--field); border: 1px solid transparent; border-radius: 999px; padding: 8px 14px; font-size: 13px; }
+.chip[aria-checked="true"] { background: rgba(124,196,255,0.16); border-color: var(--blue); color: var(--blue); font-weight: 600; }
+.custom { display: flex; gap: 8px; align-items: center; margin-top: 10px; }
+.custom input { width: 96px; background: var(--field); border: 0; border-radius: 10px; padding: 8px 10px; }
+.btn { background: var(--field); border: 0; border-radius: 10px; padding: 8px 14px; }
+.btn.primary { background: #2563eb; }
+
+.log { display: flex; flex-direction: column; gap: 8px; max-height: 46vh; overflow-y: auto; }
+.msg { max-width: 88%; padding: 8px 12px; border-radius: 14px; font-size: 13px; overflow-wrap: anywhere; }
+.msg.me { align-self: flex-end; background: #2563eb; }
+.msg.sara { align-self: flex-start; background: var(--field); }
+.suggest { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.suggest button { background: none; border: 1px solid var(--card-edge); border-radius: 999px; padding: 5px 10px; font-size: 12px; color: var(--muted); }
+
+.toast { position: absolute; left: 50%; bottom: 74px; transform: translateX(-50%); background: #0b1220; border: 1px solid var(--card-edge); padding: 8px 14px; border-radius: 999px; font-size: 12px; max-width: 90%; text-align: center; opacity: 0; pointer-events: none; transition: opacity .25s; }
+.toast.show { opacity: 1; }
+
+.sleep { position: absolute; inset: 0; background: #000; z-index: 20; display: grid; place-items: center; text-align: center; }
+.sleep .clock { font-size: 44px; font-weight: 300; color: #3a4558; font-variant-numeric: tabular-nums; }
+.sleep .sub { margin-top: 6px; font-size: 12px; color: #2c3647; }
+@media (prefers-reduced-motion: reduce) { .ear[data-s="on"] .dot { animation: none; } .switch, .switch::after, .toast { transition: none; } }
+@media (max-width: 400px) { .big { font-size: 26px; } }
+[hidden] { display: none !important; }
+/* ESP32 view and alert screen */
+:root { --alert-bg: #2b0c0e; --alert-edge: #f87171; --warn-bg: #3a2a07; --bad-bg: #3d1212; }
+.espstat { display: flex; align-items: center; gap: 8px; margin: 2px 0 10px; font-size: 13px; }
+.espstat .dot { background: var(--dim); }
+.espstat[data-s="on"] .dot { background: var(--green); }
+.espstat[data-s="warn"] .dot { background: var(--amber); }
+.rd { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--card-edge); }
+.rd:last-child { border-bottom: 0; }
+.rd .k { color: var(--muted); }
+.rd .v { font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; overflow-wrap: anywhere; }
+.tag { font-size: 11px; padding: 2px 8px; border-radius: 999px; margin-left: 8px; font-weight: 600; }
+.tag.ok { background: var(--green-soft); color: var(--green); }
+.tag.warn { background: var(--warn-bg); color: var(--amber); }
+.tag.bad { background: var(--bad-bg); color: var(--red); }
+.alert { position: absolute; inset: 0; z-index: 30; background: var(--alert-bg); display: grid; place-items: center; padding: 20px; overflow-y: auto; }
+.alert::before { content: ""; position: absolute; inset: 8px; border: 2px solid var(--alert-edge); border-radius: 20px; animation: blink 1.2s ease-in-out infinite; pointer-events: none; }
+@keyframes blink { 50% { opacity: .25; } }
+.al-box { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: center; max-width: 640px; }
+.al-box svg { width: 72px; height: 72px; color: var(--alert-edge); flex: none; }
+.al-txt { flex: 1 1 260px; min-width: 0; }
+.al-tag { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--alert-edge); }
+.al-txt h2 { font-size: 24px; margin: 4px 0 6px; }
+.al-txt p { margin: 0 0 8px; color: #fecaca; }
+.al-read { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 20px; }
+.al-time { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.al-actions { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+@media (prefers-reduced-motion: reduce) { .alert::before { animation: none; } }
+/* Landscape layout: two columns once the panel is wide enough. */
+@media (min-width: 640px) {
+  #v-home { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "temp assist" "tiles assist"; gap: 10px; align-items: stretch; }
+  #v-home > :nth-child(1) { grid-area: temp; }
+  #v-home > :nth-child(2) { grid-area: tiles; }
+  #v-home > :nth-child(3) { grid-area: assist; }
+  #v-controls, #v-settings { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start; }
+  .log { max-height: 30vh; }
+}
+@media (max-height: 460px) { .note { display: none; } header { padding-top: 10px; } .big { margin: 6px 0; } }
+/* Landscape lock: on a touch device held upright, turn the panel a quarter turn so it stays landscape relative to the phone. */
+@media (orientation: portrait) and (pointer: coarse) {
+  body { padding: 0; display: block; }
+  .shell { position: fixed; top: 0; left: 0; width: 100vh; height: 100vw; max-width: none; max-height: none; border-radius: 0; transform-origin: top left; transform: translateX(100vw) rotate(90deg); }
+}
+</style>
+
+
+<style id="sara-adaptive-style">
+  :root {
+    --sara-pad-x: clamp(10px, 2.5vw, 18px);
+    --sara-pad-y: clamp(6px, 1.5vh, 14px);
+    --sara-gap: clamp(6px, 1.4vh, 10px);
+    --sara-card-pad: clamp(8px, 1.8vh, 14px);
+    --sara-big: clamp(20px, 4.4vh, 28px);
+  }
+  html, body {
+    height: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #0f1623 !important;
+    overflow: hidden !important;
+  }
+  body {
+    display: flex !important;
+    justify-content: stretch !important;
+    align-items: stretch !important;
+    padding-top: env(safe-area-inset-top, 0px) !important;
+    padding-bottom: env(safe-area-inset-bottom, 0px) !important;
+    padding-left: env(safe-area-inset-left, 0px) !important;
+    padding-right: env(safe-area-inset-right, 0px) !important;
+  }
+  .shell {
+    width: 100% !important;
+    height: 100dvh !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    border-radius: 0 !important;
+    border: 0 !important;
+    position: relative !important;
+    transform: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+  header {
+    padding: var(--sara-pad-y) var(--sara-pad-x) 4px var(--sara-pad-x) !important;
+    align-items: center !important;
+    flex-shrink: 0 !important;
+  }
+  .brand h1 { font-size: clamp(16px, 3.6vh, 21px) !important; }
+  .brand p { font-size: clamp(9px, 1.6vh, 11px) !important; }
+  .status { flex-direction: row !important; align-items: center !important; gap: 8px !important; flex-wrap: wrap !important; justify-content: flex-end !important; }
+  main {
+    flex: 1 1 0 !important;
+    min-height: 0 !important;
+    overflow-y: auto !important;
+    padding: 4px var(--sara-pad-x) 6px var(--sara-pad-x) !important;
+    gap: var(--sara-gap) !important;
+  }
+  #v-home { gap: var(--sara-gap) !important; }
+  .card {
+    padding: var(--sara-card-pad) clamp(10px, 2.5vw, 14px) !important;
+    border-radius: 13px !important;
+  }
+  .big { font-size: var(--sara-big) !important; margin: clamp(2px, 0.8vh, 8px) 0 !important; }
+  .row { padding: clamp(2px, 0.7vh, 6px) 0 !important; }
+  .row .k { font-size: clamp(12px, 2.2vh, 14px) !important; }
+  .grid2 { gap: var(--sara-gap) !important; }
+  .tile {
+    padding: clamp(7px, 1.6vh, 12px) clamp(10px, 2.4vw, 14px) !important;
+    gap: clamp(2px, 0.8vh, 6px) !important;
+    border-radius: 13px !important;
+  }
+  .tile svg { width: clamp(16px, 3.4vh, 22px) !important; height: clamp(16px, 3.4vh, 22px) !important; }
+  .tile .t { font-size: clamp(13px, 2.5vh, 17px) !important; }
+  .tile .s { font-size: clamp(11.5px, 2.1vh, 14px) !important; }
+  h2 { font-size: clamp(14px, 2.6vh, 17px) !important; margin: 0 0 2px !important; }
+  .hint { font-size: clamp(10.5px, 1.9vh, 12px) !important; margin: 0 0 6px !important; }
+  .composer input[type="text"] { padding: clamp(7px, 1.3vh, 10px) 12px !important; font-size: clamp(12px, 2.1vh, 13px) !important; }
+  .caption { min-height: 14px !important; margin: 5px 2px 0 !important; font-size: 11px !important; }
+  .reply { margin: 5px 0 0 !important; font-size: 12px !important; }
+  nav {
+    padding: 3px var(--sara-pad-x) max(4px, env(safe-area-inset-bottom, 4px)) !important;
+    border-top: 1px solid #1c2536 !important;
+    flex-shrink: 0 !important;
+  }
+  nav button { padding: clamp(4px, 0.9vh, 8px) 0 !important; gap: 2px !important; font-size: 9.5px !important; }
+  nav button svg { width: clamp(17px, 3.2vh, 21px) !important; height: clamp(17px, 3.2vh, 21px) !important; }
+  .note { display: none !important; }
+
+  /* Portrait phones: vertical layout tuned to any screen height */
+  html[data-sara-layout="portrait"] #v-home {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+  html[data-sara-layout="portrait"] #v-controls,
+  html[data-sara-layout="portrait"] #v-settings {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  /* Landscape phones (all widths >= 520px and wider than tall): crisp 2-col home */
+  html[data-sara-layout="landscape"] #v-home {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    grid-template-areas: "temp assist" "tiles assist" !important;
+    gap: var(--sara-gap) !important;
+    align-items: stretch !important;
+  }
+  html[data-sara-layout="landscape"] #v-home > :nth-child(1) { grid-area: temp; }
+  html[data-sara-layout="landscape"] #v-home > :nth-child(2) { grid-area: tiles; }
+  html[data-sara-layout="landscape"] #v-home > :nth-child(3) { grid-area: assist; }
+  html[data-sara-layout="landscape"] #v-controls,
+  html[data-sara-layout="landscape"] #v-settings {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: var(--sara-gap) !important;
+    align-items: start !important;
+  }
+
+  /* Micro density for ultra-short or ultra-narrow phones (320px / 360px height) */
+  html[data-sara-density="micro"] header { padding: 5px 12px 3px 12px !important; }
+  html[data-sara-density="micro"] .card { padding: 8px 11px !important; }
+  html[data-sara-density="micro"] .tile { padding: 7px 10px !important; gap: 2px !important; }
+  html[data-sara-density="micro"] .big { font-size: 20px !important; margin: 2px 0 !important; }
+  html[data-sara-density="micro"] nav button { padding: 3px 0 !important; }
+
+  .sara-install-btn {
+    background: #1d4ed8;
+    color: #fff;
+    border: 0;
+    border-radius: 999px;
+    padding: 3px 9px;
+    font-size: 10.5px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+</style>
+<script>
+(function() {
+  function applyScreenFit() {
+    var root = document.documentElement;
+    var vw = window.innerWidth || root.clientWidth || 360;
+    var vh = window.innerHeight || root.clientHeight || 640;
+    var isLandscape = vw > vh && vw >= 520;
+    root.setAttribute('data-sara-layout', isLandscape ? 'landscape' : 'portrait');
+
+    var density = 'regular';
+    if (vh <= 420 || vw <= 340) density = 'micro';
+    else if (vh <= 690 || vw <= 390) density = 'compact';
+    root.setAttribute('data-sara-density', density);
+
+    var home = document.getElementById('v-home');
+    var main = document.getElementById('main');
+    if (home && main && !home.hidden) {
+      home.style.zoom = '1';
+      var avail = main.clientHeight;
+      if (avail > 0 && main.scrollHeight > avail + 2) {
+        var scale = 0.97;
+        while (scale >= 0.72 && main.scrollHeight > avail + 2) {
+          home.style.zoom = scale.toFixed(2);
+          scale -= 0.03;
+        }
+      }
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function() {
+      applyScreenFit();
+      setTimeout(applyScreenFit, 60);
+      var mainEl = document.getElementById('main');
+      if (mainEl && typeof ResizeObserver !== 'undefined') {
+        new ResizeObserver(applyScreenFit).observe(mainEl);
+      }
+      document.querySelectorAll('nav button').forEach(function(btn) {
+        btn.addEventListener('click', function() { setTimeout(applyScreenFit, 20); });
+      });
+    });
+  } else {
+    applyScreenFit();
+  }
+  window.addEventListener('resize', applyScreenFit);
+  window.addEventListener('orientationchange', function() { setTimeout(applyScreenFit, 80); });
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener('resize', applyScreenFit);
+  }
+
+  // PWA Install Prompt button for real mobile browsers (hidden inside iframe)
+  var deferredPrompt = null;
+  window.addEventListener('beforeinstallprompt', function(e) {
+    if (window.self !== window.top) return;
+    e.preventDefault();
+    deferredPrompt = e;
+    var status = document.querySelector('.status');
+    if (!status || document.getElementById('saraInstallBtn')) return;
+    var btn = document.createElement('button');
+    btn.id = 'saraInstallBtn';
+    btn.type = 'button';
+    btn.className = 'sara-install-btn';
+    btn.textContent = 'Install App';
+    btn.addEventListener('click', function() {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt();
+      deferredPrompt.userChoice.finally(function() {
+        deferredPrompt = null;
+        btn.remove();
+      });
+    });
+    status.insertBefore(btn, status.firstChild);
+  });
+})();
+</script>
+</head>
+<body>
+<div class="shell" id="shell">
+  <header>
+    <div class="brand">
+      <h1>SARA</h1>
+      <p>Smart room assistant</p>
+    </div>
+    <div class="status">
+      <span class="pill">Local online</span>
+      <span class="ear" id="ear" data-s="off"><span class="dot"></span><span id="earText">Hearing off</span></span>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HOME -->
+    <section class="view" id="v-home">
+      <div class="card">
+        <div class="label">Room temperature</div>
+        <div class="big" id="hTemp">28.4°C</div>
+        <div class="row"><span class="k">Humidity</span><span class="v" id="hHum">61%</span></div>
+        <div class="row"><span class="k">Pressure</span><span class="v" id="hPres">1008 hPa</span></div>
+      </div>
+      <div class="grid2">
+        <button class="tile" id="tilePresence" type="button" aria-label="Presence, tap to change the sample state">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="m16 15.5 2 2 3.5-4"/></svg>
+          <span class="t">Presence</span><span class="s good" id="presText">Detected</span>
+        </button>
+        <button class="tile" id="tileAuto" type="button" aria-label="Automation, tap to pause or resume">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#7cc4ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2.5"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+          <span class="t">Automation</span><span class="s info" id="autoText">Active</span>
+        </button>
+      </div>
+      <div class="card">
+        <h2>Assistant</h2>
+        <p class="hint">Ask SARA a question or give a command</p>
+        <form class="composer" id="homeForm" autocomplete="off">
+          <input type="text" id="homeInput" placeholder="Type your message..." aria-label="Message to SARA">
+          <button class="icon-btn mic" type="button" id="micBtn" aria-label="Toggle always-on listening" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>
+          </button>
+          <button class="icon-btn send" type="submit" aria-label="Send">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></svg>
+          </button>
+        </form>
+        <div class="caption" id="caption" aria-live="polite"></div>
+        <p class="reply" id="homeReply"></p>
+      </div>
+    </section>
+
+    <!-- CONTROLS -->
+    <section class="view" id="v-controls" hidden>
+      <div class="card">
+        <div class="row"><div><h2>Room light</h2><div class="hint" style="margin:0" id="lightHint">Off</div></div><button class="switch" id="lightSw" role="switch" aria-checked="false" aria-label="Room light"></button></div>
+      </div>
+      <div class="card">
+        <div class="row"><div><h2>Ventilation fan</h2><div class="hint" style="margin:0" id="fanHint">Off</div></div><button class="switch" id="fanSw" role="switch" aria-checked="false" aria-label="Ventilation fan"></button></div>
+        <div class="slider-row"><div class="top"><span>Speed</span><span id="fanVal">50%</span></div><input type="range" id="fanRange" min="10" max="100" step="5" value="50" aria-label="Fan speed"></div>
+      </div>
+      <div class="card">
+        <div class="row"><div><h2>Auto ventilation</h2><div class="hint" style="margin:0">Fan starts when the room gets warm</div></div><button class="switch" id="autoSw" role="switch" aria-checked="true" aria-label="Automation"></button></div>
+        <div class="slider-row"><div class="top"><span>Start above</span><span id="thrVal">30°C</span></div><input type="range" id="thrRange" min="24" max="36" step="0.5" value="30" aria-label="Temperature threshold"></div>
+      </div>
+      <div class="card">
+        <h2>Sensor unit</h2>
+        <p class="hint">Ceiling enclosure, sample values</p>
+        <div class="row"><span class="k">Link</span><span class="v good">Connected</span></div>
+        <div class="row"><span class="k">Ambient light</span><span class="v" id="luxVal">180 lx</span></div>
+        <div class="row"><span class="k">Air index (relative)</span><span class="v" id="airVal">Fresh</span></div>
+      </div>
+    </section>
+
+    <!-- ASSISTANT -->
+    <section class="view" id="v-assistant" hidden>
+      <div class="card">
+        <h2>Conversation</h2>
+        <p class="hint">Typed or spoken. Try a suggestion.</p>
+        <div class="log" id="log" aria-live="polite"></div>
+        <div class="suggest" id="suggest"></div>
+      </div>
+      <form class="card composer" id="asstForm" autocomplete="off">
+        <input type="text" id="asstInput" placeholder="Type your message..." aria-label="Message to SARA">
+        <button class="icon-btn send" type="submit" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></svg></button>
+      </form>
+    </section>
+
+    <!-- DEVICE -->
+    <section class="view" id="v-device" hidden>
+      <div class="card">
+        <h2>ESP32 link</h2>
+        <p class="hint">Scan for your ESP32 over Bluetooth, plug it in by USB, or try the demo.</p>
+        <div class="espstat" id="espStat" data-s="off"><span class="dot"></span><span id="espState">Disconnected</span></div>
+        <div class="custom" style="flex-wrap:wrap;margin-top:0">
+          <button class="btn primary" type="button" id="espScan">Scan Bluetooth</button>
+          <button class="btn" type="button" id="espUsb">Connect USB</button>
+          <button class="btn" type="button" id="espDemo">Try demo</button>
+          <button class="btn" type="button" id="espOff" hidden>Disconnect</button>
+        </div>
+        <p class="hint" id="espMsg" style="margin:10px 0 0" aria-live="polite"></p>
+      </div>
+      <div class="card">
+        <h2>Sensor readings</h2>
+        <p class="hint" id="espAge">Waiting for a connection</p>
+        <div id="espRows"></div>
+      </div>
+      <div class="card">
+        <h2>Talk to ESP32</h2>
+        <p class="hint">Send a command. Light and fan changes from the other tabs, and “SARA, buzzer on”, are sent here too.</p>
+        <form class="composer" id="espForm" autocomplete="off">
+          <input type="text" id="espCmd" placeholder='Command, e.g. ping or {"cmd":"light","on":1}' aria-label="Command for ESP32">
+          <button class="icon-btn send" type="submit" aria-label="Send to ESP32"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z"/></svg></button>
+        </form>
+        <div class="chips" id="espQuick" style="margin-top:10px"></div>
+        <div class="log" id="espLog" style="margin-top:10px;max-height:110px"></div>
+      </div>
+      <div class="card" id="espDemoCard" hidden>
+        <h2>Demo alert</h2>
+        <p class="hint">Shows how the alert screen looks when the ESP32 reports a problem.</p>
+        <div class="custom" style="flex-wrap:wrap;margin-top:0">
+          <select id="demoAlertKey" aria-label="Alert type" style="background:var(--field);border:0;border-radius:10px;padding:8px 10px;color:var(--fg)">
+            <option value="gas">Gas level high</option>
+            <option value="fire">Fire or smoke</option>
+            <option value="temp">Room too hot</option>
+            <option value="motion">Motion detected</option>
+            <option value="water">Water leak</option>
+          </select>
+          <button class="btn primary" type="button" id="demoAlertBtn">Send alert</button>
+          <button class="btn" type="button" id="demoClearBtn">Clear alert</button>
+        </div>
+      </div>
+      <div class="card">
+        <h2>What the ESP32 should send</h2>
+        <p class="hint" style="margin:0">One JSON object per line, about every 2 seconds, for example <span style="font-family:monospace">{"t":28.4,"h":61,"p":1008,"lux":180,"gas":120,"pir":1,"alert":""}</span>. Set <span style="font-family:monospace">"alert"</span> to <span style="font-family:monospace">gas</span>, <span style="font-family:monospace">fire</span>, <span style="font-family:monospace">temp</span>, <span style="font-family:monospace">motion</span> or <span style="font-family:monospace">water</span> to raise the alert screen, and back to an empty string to clear it. Over Bluetooth use the Nordic UART service (6e400001-b5a0-f393-e0a9-e50e24dcca9e). Over USB use 115200 baud.</p>
+      </div>
+    </section>
+
+    <!-- SETTINGS -->
+    <section class="view" id="v-settings" hidden>
+      <div class="card">
+        <h2>Screen sleep</h2>
+        <p class="hint">Turn the display off after no touch. Listening keeps running while the screen is off.</p>
+        <div class="chips" id="sleepChips" role="radiogroup" aria-label="Screen sleep delay"></div>
+        <div class="custom">
+          <input type="number" id="customSec" min="5" max="86400" step="1" placeholder="Seconds" aria-label="Custom delay in seconds">
+          <button class="btn" type="button" id="customBtn">Set custom</button>
+          <button class="btn primary" type="button" id="sleepNow">Sleep now</button>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Hearing</h2>
+        <div class="row"><div><div style="font-weight:600">Always listening</div><div class="hint" style="margin:0">Restarts on its own when it stops</div></div><button class="switch" id="listenSw" role="switch" aria-checked="true" aria-label="Always listening"></button></div>
+        <div class="row"><div><div style="font-weight:600">Say “SARA” first</div><div class="hint" style="margin:0">Only act on speech that starts with the name</div></div><button class="switch" id="wakeSw" role="switch" aria-checked="true" aria-label="Wake word"></button></div>
+        <div class="row"><div><div style="font-weight:600">Spoken replies</div><div class="hint" style="margin:0">SARA answers out loud</div></div><button class="switch" id="speakSw" role="switch" aria-checked="true" aria-label="Spoken replies"></button></div>
+        <p class="hint" id="hearHelp" style="margin:6px 0 0"></p>
+      </div>
+      <div class="card">
+        <h2>Voice</h2>
+        <p class="hint">How SARA talks back. Voices come from your device, so the choice differs by phone. Hinglish replies are Hindi in English letters, and you can speak commands like “SARA, batti chalu karo” if your device recognises them.</p>
+        <div class="row"><span style="font-weight:600">Language</span><div class="chips" style="margin:0" id="langChips" role="radiogroup" aria-label="Reply language"></div></div>
+        <div class="row"><span style="font-weight:600">Voice</span><div class="chips" style="margin:0" id="genderChips" role="radiogroup" aria-label="Voice"></div></div>
+        <div class="custom"><button class="btn primary" type="button" id="voiceTest">Test voice</button><span class="hint" id="voiceName" style="margin:0"></span></div>
+      </div>
+      <div class="card">
+        <h2>AI brain</h2>
+        <p class="hint">Lets SARA answer anything and look things up online, even outside Claude. Add your own key from Google AI Studio (Gemini, searches Google) or the Anthropic Console (Claude, searches the web). The key stays on this phone only, and usage is billed to your key.</p>
+        <div class="row"><span style="font-weight:600">Service</span>
+          <select id="aiProv" aria-label="AI service" style="background:var(--field);border:0;border-radius:10px;padding:8px 10px;color:var(--fg)">
+            <option value="auto">Automatic</option>
+            <option value="gemini">Google Gemini</option>
+            <option value="anthropic">Claude</option>
+          </select></div>
+        <div class="custom" style="flex-wrap:wrap">
+          <input type="password" id="aiKey" placeholder="API key" autocomplete="off" aria-label="API key" style="flex:1 1 180px;width:auto">
+          <input type="text" id="aiModel" placeholder="Model (optional)" autocomplete="off" aria-label="Model name" style="flex:1 1 140px;width:auto">
+        </div>
+        <div class="custom" style="flex-wrap:wrap"><button class="btn primary" type="button" id="aiSave">Save</button><button class="btn" type="button" id="aiTest">Test</button><span class="hint" id="aiStatus" style="margin:0;overflow-wrap:anywhere"></span></div>
+      </div>
+      <div class="card">
+        <h2>Display</h2>
+        <div class="row"><span style="font-weight:600">Temperature unit</span>
+          <div class="chips" style="margin:0" id="unitChips" role="radiogroup" aria-label="Temperature unit"></div></div>
+      </div>
+      <div class="card">
+        <h2>About this preview</h2>
+        <p class="hint" style="margin:0">Readings are simulated. In the finished unit the ceiling sensor enclosure sends real temperature, humidity, pressure, light and air readings over the wired link.</p>
+      </div>
+    </section>
+  </main>
+
+  <nav aria-label="Main">
+    <button type="button" data-view="home" aria-current="page" aria-label="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5h4v5"/></svg><span>Home</span></button>
+    <button type="button" data-view="controls" aria-label="Controls"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/><path d="M4 12h3M11 12h9"/><circle cx="9" cy="12" r="0.01"/></svg><span>Controls</span></button>
+    <button type="button" data-view="assistant" aria-label="Assistant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="10" rx="3"/><path d="M12 4v4M9.5 13h.01M14.5 13h.01"/></svg><span>Assistant</span></button>
+    <button type="button" data-view="device" aria-label="ESP32"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2.5"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg><span>ESP32</span></button>
+    <button type="button" data-view="settings" aria-label="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span>Settings</span></button>
+  </nav>
+  <p class="note">Concept preview — sample readings, not live sensor data</p>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="alert" id="alert" hidden role="alertdialog" aria-labelledby="alTitle" aria-describedby="alDetail">
+    <div class="al-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>
+      <div class="al-txt">
+        <div class="al-tag">ESP32 alert</div>
+        <h2 id="alTitle">Alert</h2>
+        <p id="alDetail"></p>
+        <div class="al-read" id="alRead"></div>
+        <div class="al-time" id="alTime"></div>
+        <div class="al-actions"><button class="btn" type="button" id="alMute">Mute sound</button><button class="btn primary" type="button" id="alAck">Acknowledge</button></div>
+      </div>
+    </div>
+  </div>
+  <div class="sleep" id="sleep" hidden>
+    <div><div class="clock" id="clock">--:--</div><div class="sub" id="sleepSub">Tap to wake</div></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var DEFAULTS = { voiceLang: "en", voiceGender: "female", sleepSec: 30, listen: true, wake: true, speak: true, unit: "C", threshold: 30, auto: true };
+  var settings = Object.assign({}, DEFAULTS);
+  try { var raw = localStorage.getItem("sara.settings"); if (raw) settings = Object.assign(settings, JSON.parse(raw)); } catch (e) {}
+  function save() { try { localStorage.setItem("sara.settings", JSON.stringify(settings)); } catch (e) {} }
+
+  var S = { temp: 28.4, hum: 61, pres: 1008, lux: 180, air: 38, present: true };
+  var light = { on: false };
+  var fan = { on: false, speed: 50, auto: false };
+  var lastActive = Date.now();
+  var sleeping = false;
+  var speaking = false;
+  var toastTimer = null;
+
+  function toast(t) {
+    var el = $("toast"); el.textContent = t; el.classList.add("show");
+    clearTimeout(toastTimer); toastTimer = setTimeout(function () { el.classList.remove("show"); }, 2600);
+  }
+  function fmtT(c) { return settings.unit === "F" ? (c * 9 / 5 + 32).toFixed(1) + "°F" : c.toFixed(1) + "°C"; }
+  function airLabel(a) { return a < 50 ? "Fresh" : a < 100 ? "Moderate" : "Stale"; }
+  function durLabel(s) { return s === 0 ? "Never" : s < 60 ? s + " sec" : s % 60 === 0 ? (s / 60) + " min" : s + " sec"; }
+
+  /* ---------- Render ---------- */
+  function setSwitch(id, on) { $(id).setAttribute("aria-checked", on ? "true" : "false"); }
+  function render() {
+    $("hTemp").textContent = fmtT(S.temp);
+    $("hHum").textContent = Math.round(S.hum) + "%";
+    $("hPres").textContent = Math.round(S.pres) + " hPa";
+    $("presText").textContent = S.present ? "Detected" : "Not detected";
+    $("presText").className = "s " + (S.present ? "good" : "off");
+    $("autoText").textContent = settings.auto ? "Active" : "Paused";
+    $("autoText").className = "s " + (settings.auto ? "info" : "off");
+    setSwitch("lightSw", light.on); $("lightHint").textContent = light.on ? "On" : "Off";
+    setSwitch("fanSw", fan.on);
+    $("fanHint").textContent = fan.on ? ("Running at " + fan.speed + "%" + (fan.auto ? " (automatic)" : "")) : "Off";
+    $("fanRange").value = fan.speed; $("fanVal").textContent = fan.speed + "%";
+    setSwitch("autoSw", settings.auto);
+    var th = settings.threshold;
+    $("thrRange").value = th; $("thrVal").textContent = fmtT(th);
+    $("luxVal").textContent = Math.round(S.lux) + " lx";
+    $("airVal").textContent = airLabel(S.air);
+    setSwitch("listenSw", settings.listen); setSwitch("wakeSw", settings.wake); setSwitch("speakSw", settings.speak);
+    $("micBtn").setAttribute("aria-pressed", settings.listen ? "true" : "false");
+    renderChips();
+  }
+  var SLEEP_OPTS = [[15, "15 sec"], [30, "30 sec"], [60, "1 min"], [300, "5 min"], [600, "10 min"], [0, "Never"]];
+  function renderChips() {
+    var box = $("sleepChips"); box.textContent = "";
+    var isPreset = SLEEP_OPTS.some(function (o) { return o[0] === settings.sleepSec; });
+    SLEEP_OPTS.forEach(function (o) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "chip"; b.setAttribute("role", "radio");
+      b.setAttribute("aria-checked", settings.sleepSec === o[0] ? "true" : "false");
+      b.textContent = o[1];
+      b.addEventListener("click", function () { settings.sleepSec = o[0]; save(); renderChips(); toast("Screen sleep: " + o[1]); });
+      box.appendChild(b);
+    });
+    if (!isPreset) {
+      var c = document.createElement("button");
+      c.type = "button"; c.className = "chip"; c.setAttribute("role", "radio"); c.setAttribute("aria-checked", "true");
+      c.textContent = "Custom · " + durLabel(settings.sleepSec);
+      box.appendChild(c);
+    }
+    var ub = $("unitChips"); ub.textContent = "";
+    ["C", "F"].forEach(function (u) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "chip"; b.setAttribute("role", "radio");
+      b.setAttribute("aria-checked", settings.unit === u ? "true" : "false");
+      b.textContent = "°" + u;
+      b.addEventListener("click", function () { settings.unit = u; save(); render(); });
+      ub.appendChild(b);
+    });
+    renderVoiceChips();
+  }
+
+  /* ---------- Navigation ---------- */
+  function showView(name) {
+    ["home", "controls", "assistant", "device", "settings"].forEach(function (v) { $("v-" + v).hidden = v !== name; });
+    document.querySelectorAll("nav button").forEach(function (b) {
+      if (b.dataset.view === name) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
+    });
+    $("main").scrollTop = 0;
+  }
+  document.querySelectorAll("nav button").forEach(function (b) {
+    b.addEventListener("click", function () { showView(b.dataset.view); });
+  });
+
+  /* ---------- Controls ---------- */
+  function setLight(on) { light.on = on; render(); espSend({ cmd: "light", on: on ? 1 : 0 }); }
+  function setFan(on, speed, auto) {
+    fan.on = on; if (typeof speed === "number") fan.speed = Math.max(10, Math.min(100, Math.round(speed / 5) * 5));
+    fan.auto = !!auto; render(); espSend({ cmd: "fan", on: fan.on ? 1 : 0, speed: fan.speed });
+  }
+  $("lightSw").addEventListener("click", function () { setLight(!light.on); });
+  $("fanSw").addEventListener("click", function () { setFan(!fan.on, undefined, false); });
+  $("fanRange").addEventListener("input", function (e) { setFan(true, Number(e.target.value), false); });
+  $("autoSw").addEventListener("click", function () { settings.auto = !settings.auto; save(); render(); });
+  $("tileAuto").addEventListener("click", function () { settings.auto = !settings.auto; save(); render(); });
+  $("tilePresence").addEventListener("click", function () { S.present = !S.present; render(); toast("Sample presence changed"); });
+  $("thrRange").addEventListener("input", function (e) { settings.threshold = Number(e.target.value); save(); render(); });
+  $("listenSw").addEventListener("click", function () { setListening(!settings.listen); });
+  $("micBtn").addEventListener("click", function () { setListening(!settings.listen); });
+  $("wakeSw").addEventListener("click", function () { settings.wake = !settings.wake; save(); render(); });
+  $("speakSw").addEventListener("click", function () { settings.speak = !settings.speak; save(); render(); });
+  $("customBtn").addEventListener("click", function () {
+    var n = Math.round(Number($("customSec").value));
+    if (!n || n < 5 || n > 86400) { toast("Enter 5 to 86400 seconds"); return; }
+    settings.sleepSec = n; save(); renderChips(); toast("Screen sleep: " + durLabel(n));
+  });
+  $("sleepNow").addEventListener("click", function () { goToSleep(); });
+
+  /* ---------- Simulated sensors and automation ---------- */
+  function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+  setInterval(function () {
+    var cool = fan.on ? (fan.speed / 100) * 0.05 : 0;
+    if (!esp.on) {
+    S.temp = clamp(S.temp + (Math.random() - 0.5) * 0.12 + (28.6 - S.temp) * 0.01 - cool + (light.on ? 0.008 : 0), 22, 38);
+    S.hum = clamp(S.hum + (Math.random() - 0.5) * 0.4 + (61 - S.hum) * 0.01, 35, 85);
+    S.pres = clamp(S.pres + (Math.random() - 0.5) * 0.15, 995, 1020);
+    S.lux = clamp(S.lux + (Math.random() - 0.5) * 6 + (light.on ? 4 : -2) , 20, light.on ? 420 : 200);
+    S.air = clamp(S.air + (Math.random() - 0.5) * 3, 10, 140);
+    }
+    if (settings.auto) {
+      var th = settings.threshold;
+      if (S.temp > th && !fan.on) { setFan(true, 30 + (S.temp - th) * 20, true); toast("Room is warm, fan started"); }
+      else if (fan.auto && fan.on && S.temp < th - 0.5) { setFan(false, undefined, false); toast("Room cooled, fan stopped"); }
+      else if (fan.auto && fan.on) { fan.speed = Math.max(10, Math.min(100, Math.round((30 + (S.temp - th) * 20) / 5) * 5)); }
+    }
+    render();
+  }, 2000);
+
+  /* ---------- Assistant ---------- */
+  var log = [];
+  var lastQuery = "";
+  var sampleFn = null, sampleTried = false;
+  function getSample() {
+    if (sampleTried) return Promise.resolve(sampleFn);
+    sampleTried = true;
+    if (!(window.claude && window.claude.use)) return Promise.resolve(null);
+    return window.claude.use("sample").then(function (s) { sampleFn = s; return s; }).catch(function () { return null; });
+  }
+  function askAI(q) {
+    if (useApi()) { askApi(q); return; }
+    say("sara", "Checking that for you…");
+    getSample().then(function (sample) {
+      if (!sample) { log.pop(); reply("Live answers need an AI key. Add one in Settings, under AI brain. I can still run room commands."); return null; }
+      var prompt = "You are SARA, a smart room assistant on a wall display. Answer in at most two short plain-text sentences. " +
+        "Room now: " + fmtT(S.temp) + ", humidity " + Math.round(S.hum) + "%, pressure " + Math.round(S.pres) + " hPa, light " + (light.on ? "on" : "off") + ", fan " + (fan.on ? fan.speed + "%" : "off") + ". " +
+        "Local date and time: " + new Date().toString() + ". " +
+        "If the question needs live information such as weather, news, scores or prices, use any web search tool you have. If you cannot get live data, say so plainly instead of guessing. " +
+        (settings.voiceLang === "hi" ? "Reply in Hinglish: Hindi written in English letters. " : "") + "Question: " + q;
+      return sample(prompt, { modelTier: "quick", cache: false }).then(function (r) {
+        log.pop(); reply((r && r.text ? r.text : "I have no answer for that.").trim());
+      });
+    }).catch(function (err) {
+      var code = err && err.code; log.pop();
+      reply(code === "not_granted" ? "Live answers need your permission. Ask again and allow it." : code === "rate_limited" ? "Too many questions at once. Try again in a moment." : "I could not get an answer right now.");
+    });
+  }
+  function say(who, text) {
+    log.push({ who: who, text: text });
+    if (log.length > 40) log.shift();
+    var box = $("log"); box.textContent = "";
+    log.forEach(function (m) {
+      var d = document.createElement("div"); d.className = "msg " + (who === "x" ? "" : (m.who === "me" ? "me" : "sara")); d.textContent = m.text; box.appendChild(d);
+    });
+    box.scrollTop = box.scrollHeight;
+    if (who === "sara") { $("homeReply").textContent = text; }
+  }
+  function speak(text) {
+    if (!settings.speak) return;
+    try {
+      if (!window.speechSynthesis) return;
+      speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(text); applyVoice(u);
+      speaking = true;
+      u.onend = u.onerror = function () { setTimeout(function () { speaking = false; }, 400); };
+      speechSynthesis.speak(u);
+    } catch (e) { speaking = false; }
+  }
+  function reply(text) { text = hing(text); say("sara", text); speak(text); }
+
+  function parse(text, fromVoice) {
+    var t = text.toLowerCase().replace(/[.,!?]/g, " ").replace(/\s+/g, " ").trim();
+    t = hinglishIn(t);
+    if (fromVoice && settings.wake) {
+      var m = t.match(/\b(sara|sarah|zara)\b\s*(.*)$/);
+      if (!m) return null;
+      t = m[2] || "";
+      if (!t) return "I'm here. What do you need?";
+    }
+    t = t.replace(/^(hey|hi|ok|okay)\s+/, "").replace(/^(please\s+)/, "");
+    lastQuery = t;
+    var n = t.match(/(\d{1,3})\s*(%|percent)?/);
+    var sl = t.match(/(?:sleep|screen).*?(\d+)\s*(second|sec|minute|min)/);
+    if (sl) {
+      var secs = Number(sl[1]) * (sl[2].indexOf("min") === 0 ? 60 : 1);
+      if (secs < 5) return "The shortest screen sleep is 5 seconds.";
+      settings.sleepSec = secs; save(); render(); return "Screen will sleep after " + durLabel(secs) + ".";
+    }
+    if (/(never).*(sleep)|(sleep).*(never)|keep.*screen on/.test(t)) { settings.sleepSec = 0; save(); render(); return "Screen sleep is off."; }
+    if (/\b(sleep now|screen off|turn off the screen|go to sleep)\b/.test(t)) { setTimeout(goToSleep, 1200); return "Going to sleep. Say my name or tap to wake me."; }
+    if (/\b(buzzer|alarm)\b/.test(t)) {
+      if (!esp.on) return "Connect an ESP32 first.";
+      espSend({ cmd: "buzzer", on: /off|stop/.test(t) ? 0 : 1 });
+      return "Buzzer command sent.";
+    }
+    if (/\b(light|lights|lamp)\b/.test(t)) {
+      if (/\boff\b|turn off|switch off/.test(t)) { setLight(false); return "Light off."; }
+      if (/\bon\b|turn on|switch on/.test(t)) { setLight(true); return "Light on."; }
+      return "The light is " + (light.on ? "on." : "off.");
+    }
+    if (/\b(fan|ventilation|vent)\b/.test(t)) {
+      if (/\boff\b|stop/.test(t)) { setFan(false, undefined, false); return "Fan off."; }
+      if (/faster|increase|higher/.test(t)) { setFan(true, fan.speed + 20, false); return "Fan speed " + fan.speed + "%."; }
+      if (/slower|decrease|lower/.test(t)) { setFan(true, fan.speed - 20, false); return "Fan speed " + fan.speed + "%."; }
+      if (n && /speed|percent|%|to|at/.test(t)) { setFan(true, Number(n[1]), false); return "Fan at " + fan.speed + "%."; }
+      if (/\bon\b|start/.test(t)) { setFan(true, undefined, false); return "Fan on at " + fan.speed + "%."; }
+      return "The fan is " + (fan.on ? "running at " + fan.speed + "%." : "off.");
+    }
+    if (/\bautomation\b|\bauto\b/.test(t)) {
+      if (/pause|off|stop|disable/.test(t)) { settings.auto = false; save(); render(); return "Automation paused."; }
+      if (/\bon\b|resume|start|enable|activate/.test(t)) { settings.auto = true; save(); render(); return "Automation active."; }
+      return "Automation is " + (settings.auto ? "active." : "paused.");
+    }
+    if (/temperature|\bhot\b|\bcold\b|warm|degrees/.test(t)) return "The room is " + fmtT(S.temp) + ".";
+    if (/humid/.test(t)) return "Humidity is " + Math.round(S.hum) + " percent.";
+    if (/pressure/.test(t)) return "Pressure is " + Math.round(S.pres) + " hectopascals.";
+    if (/\bair\b|gas|smell|stuffy/.test(t)) return "The relative air index looks " + airLabel(S.air).toLowerCase() + ".";
+    if (/status|summary|room|how is|how's/.test(t))
+      return "Room " + fmtT(S.temp) + ", humidity " + Math.round(S.hum) + "%, pressure " + Math.round(S.pres) + " hPa. Light " + (light.on ? "on" : "off") + ", fan " + (fan.on ? fan.speed + "%" : "off") + ".";
+    if (/\b(hello|hi|hey)\b/.test(t)) return "Hello. Ask for the room status or tell me to switch something.";
+    if (/help|what can you do/.test(t)) return "I can switch the light, set the fan speed, pause automation, read the room, and change the screen sleep time.";
+    if (/^(what('s| is)? the )?(time|samay)( now| please| kya hai)?$|what time is it|kitne baje/.test(t)) return "It is " + new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) + ".";
+    if (/\b(today'?s date|what day|date today|aaj ki tarikh|aaj kaun sa din)\b/.test(t)) return "Today is " + new Date().toLocaleDateString([], { weekday: "long", day: "numeric", month: "long", year: "numeric" }) + ".";
+    if (/who are you|tum kaun ho|aap kaun ho/.test(t)) return "I am SARA, your smart room assistant. I run room commands on this device and look things up online.";
+    var mm = t.replace(/^(what is|what's|calculate|solve)\s+/, "").replace(/\bx\b/g, "*");
+    if (/^[\d\s+\-*/()%]+$/.test(mm) && /[+\-*/%]/.test(mm) && /\d/.test(mm)) {
+      try { var val = Function('"use strict";return (' + mm + ")")(); if (isFinite(val)) return "That is " + Math.round(val * 1e6) / 1e6 + "."; } catch (e) {}
+    }
+    return "__ask__";
+  }
+  function handle(text, fromVoice) {
+    text = (text || "").trim(); if (!text) return;
+    var r = parse(text, fromVoice);
+    if (r === null) return;
+    say("me", text);
+    if (r === "__ask__") { askAI(lastQuery || text); if (fromVoice) wake(); return; }
+    reply(r);
+    if (fromVoice) wake();
+  }
+  function submitFrom(inputId) {
+    var el = $(inputId); var v = el.value; el.value = ""; handle(v, false);
+  }
+  $("homeForm").addEventListener("submit", function (e) { e.preventDefault(); submitFrom("homeInput"); });
+  $("asstForm").addEventListener("submit", function (e) { e.preventDefault(); submitFrom("asstInput"); });
+  ["Room status", "Turn on the light", "Fan to 60 percent", "Pause automation", "Weather in Mumbai today"].forEach(function (s) {
+    var b = document.createElement("button"); b.type = "button"; b.textContent = s;
+    b.addEventListener("click", function () { handle(s, false); });
+    $("suggest").appendChild(b);
+  });
+  say("sara", "Hi, I'm SARA. Ask about the room or tell me what to switch.");
+  $("homeReply").textContent = "";
+
+  /* ---------- Screen sleep ---------- */
+  function tickClock() { $("clock").textContent = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }); }
+  function goToSleep() {
+    sleeping = true; $("sleep").hidden = false; tickClock();
+    $("sleepSub").textContent = settings.listen && heard.on ? "Listening · tap to wake" : "Tap to wake";
+  }
+  function wake() { lastActive = Date.now(); if (sleeping) { sleeping = false; $("sleep").hidden = true; } }
+  function touch(e) {
+    var wasSleeping = sleeping;
+    wake();
+    if (wasSleeping && e && e.preventDefault) { e.preventDefault(); e.stopPropagation(); }
+    kickVoice();
+  }
+  document.addEventListener("pointerdown", touch, true);
+  document.addEventListener("keydown", function (e) { touch(e); }, true);
+  document.addEventListener("pointermove", function () { lastActive = Date.now(); }, { passive: true });
+  setInterval(function () {
+    if (sleeping) { tickClock(); return; }
+    if (settings.sleepSec > 0 && Date.now() - lastActive >= settings.sleepSec * 1000) goToSleep();
+  }, 1000);
+
+  /* ---------- Always-on hearing ---------- */
+  var dict = null;
+  var heard = { on: false, denied: false, unsupported: false, retry: null };
+  function earState() {
+    var ear = $("ear"), tx = $("earText"), help = $("hearHelp");
+    var s = "off", t = "Hearing off", h = "";
+    if (!settings.listen) { s = "off"; t = "Hearing off"; h = "Listening is switched off."; }
+    else if (heard.unsupported) { s = "deny"; t = "No microphone here"; h = "This view cannot listen. Open the page in Chrome, Edge or the Claude desktop app. Typing still works."; }
+    else if (heard.denied) { s = "deny"; t = "Mic blocked"; h = "Microphone access was declined for this page load. Reload the page and allow it."; }
+    else if (heard.on) { s = "on"; t = "Listening"; h = "Listening now. Say “SARA, turn on the light”."; }
+    else { s = "wait"; t = "Tap to start hearing"; h = "Browsers need one tap before the microphone can start. Tap anywhere."; }
+    ear.dataset.s = s; tx.textContent = t; help.textContent = h;
+    if (sleeping) $("sleepSub").textContent = heard.on ? "Listening · tap to wake" : "Tap to wake";
+  }
+  function startListening() {
+    if (!dict || !settings.listen || heard.denied || heard.on) return;
+    try {
+      var p = dict.start();
+      if (p && p.catch) p.catch(function (err) {
+        var msg = String((err && (err.code || err.message)) || err);
+        if (msg.indexOf("not_granted") >= 0) heard.denied = true;
+        heard.on = false; earState();
+      });
+    } catch (e) { heard.on = false; earState(); }
+  }
+  function kickVoice() { if (settings.listen && !heard.on) startListening(); }
+  function setListening(on) {
+    settings.listen = on; save();
+    if (on) { heard.denied = false; startListening(); }
+    else if (dict) { try { var p = dict.stop(); if (p && p.catch) p.catch(function () {}); } catch (e) {} heard.on = false; }
+    render(); earState();
+  }
+  function initVoice() {
+    var SRc = window.SpeechRecognition || window.webkitSpeechRecognition;
+    var use = window.claude && window.claude.use;
+    (use ? window.claude.use("dictation") : Promise.resolve(null)).then(function (d) {
+      if (!d) { if (!SRc) { heard.unsupported = true; earState(); return; } d = srShim(SRc); }
+      dict = d;
+      d.onPartial(function (r) { if (!speaking) $("caption").textContent = "“" + r.text + "”"; });
+      d.onFinal(function (r) {
+        if (speaking) return;
+        $("caption").textContent = r.text ? "Heard: " + r.text : "";
+        handle(r.text, true);
+      });
+      d.onState(function (r) {
+        var st = r.state, why = r.reason;
+        heard.on = st === "listening";
+        earState();
+        if (st === "idle" && settings.listen && !heard.denied && why !== "viewer_stopped") {
+          clearTimeout(heard.retry);
+          heard.retry = setTimeout(startListening, 700);
+        }
+      });
+      earState(); startListening();
+    }).catch(function () { heard.unsupported = true; earState(); });
+  }
+
+
+  /* ---------- Voice choice ---------- */
+  var voices = [];
+  function loadVoices() { try { voices = speechSynthesis.getVoices() || []; } catch (e) { voices = []; } }
+  try { loadVoices(); speechSynthesis.onvoiceschanged = function () { loadVoices(); renderVoiceChips(); }; } catch (e) {}
+  var FEMALE = /female|woman|zira|heera|hazel|susan|samantha|veena|kalpana|swara|neerja|aria|jenny|karen|moira|tessa|fiona|google हिन्दी|google us english/i;
+  var MALE = /\bmale\b|david|mark|ravi|hemant|prabhat|madhur|rishi|aaron|daniel|alex|fred|guy/i;
+  function pickVoice() {
+    var hi = settings.voiceLang === "hi";
+    var prefixes = hi ? ["hi", "en-in"] : ["en-in", "en"];
+    var pool = [];
+    prefixes.forEach(function (p) {
+      if (pool.length) return;
+      pool = (voices || []).filter(function (v) { return v.lang && v.lang.toLowerCase().indexOf(p) === 0; });
+    });
+    var male = settings.voiceGender === "male";
+    var match = pool.filter(function (v) { return male ? (MALE.test(v.name) && !/female/i.test(v.name)) : FEMALE.test(v.name); });
+    return { v: match[0] || pool[0] || null, matched: !!match[0] };
+  }
+  function applyVoice(u) {
+    var pv = pickVoice();
+    if (pv.v) { u.voice = pv.v; u.lang = pv.v.lang; } else { u.lang = settings.voiceLang === "hi" ? "hi-IN" : "en-IN"; }
+    u.rate = 1;
+    u.pitch = pv.matched ? 1 : (settings.voiceGender === "male" ? 0.75 : 1.15);
+  }
+  function renderVoiceChips() {
+    function fill(id, opts, key, label) {
+      var box = $(id); if (!box) return; box.textContent = "";
+      opts.forEach(function (o) {
+        var b = document.createElement("button");
+        b.type = "button"; b.className = "chip"; b.setAttribute("role", "radio");
+        b.setAttribute("aria-checked", settings[key] === o[0] ? "true" : "false");
+        b.textContent = o[1];
+        b.addEventListener("click", function () { settings[key] = o[0]; save(); renderVoiceChips(); toast(label + ": " + o[1]); });
+        box.appendChild(b);
+      });
+    }
+    fill("langChips", [["en", "English"], ["hi", "Hinglish"]], "voiceLang", "Language");
+    fill("genderChips", [["female", "Female"], ["male", "Male"]], "voiceGender", "Voice");
+    var pv = pickVoice();
+    var nm = $("voiceName"); if (nm) nm.textContent = pv.v ? pv.v.name + (pv.matched ? "" : " (pitch adjusted)") : "Device default voice";
+  }
+  $("voiceTest").addEventListener("click", function () {
+    if (!settings.speak) { toast("Turn on spoken replies first"); return; }
+    speak(settings.voiceLang === "hi" ? "Namaste, main SARA hoon. Aap kaise hain?" : "Hello, I am SARA. How can I help?");
+  });
+  var HING = [
+    [/^Light on\.$/, "Light chalu kar di."], [/^Light off\.$/, "Light band kar di."],
+    [/^The light is on\.$/, "Light chalu hai."], [/^The light is off\.$/, "Light band hai."],
+    [/^Fan off\.$/, "Fan band kar diya."], [/^Fan on at (\d+)%\.$/, "Fan $1% par chalu kar diya."],
+    [/^Fan at (\d+)%\.$/, "Fan ab $1% par hai."], [/^Fan speed (\d+)%\.$/, "Fan ki speed $1% hai."],
+    [/^The fan is running at (\d+)%\.$/, "Fan $1% par chal raha hai."], [/^The fan is off\.$/, "Fan band hai."],
+    [/^Automation paused\.$/, "Automation roka gaya."], [/^Automation active\.$/, "Automation chalu hai."],
+    [/^Automation is active\.$/, "Automation chalu hai."], [/^Automation is paused\.$/, "Automation ruka hua hai."],
+    [/^The room is (.+)\.$/, "Room ka temperature $1 hai."], [/^Humidity is (\d+) percent\.$/, "Humidity $1 percent hai."],
+    [/^Pressure is (\d+) hectopascals\.$/, "Pressure $1 hPa hai."], [/^The relative air index looks (.+)\.$/, "Hawa ka index $1 lag raha hai."],
+    [/^Room (.+), humidity (\d+)%, pressure (\d+) hPa\. Light (\w+), fan (.+)\.$/, "Room $1, humidity $2%, pressure $3 hPa. Light $4, fan $5."],
+    [/^Hello\..*$/, "Namaste! Room ka status poochiye ya kuch chalu ya band karne ko boliye."],
+    [/^I'm here\. What do you need\?$/, "Haan, main yahan hoon. Bataiye, kya karna hai?"],
+    [/^Screen will sleep after (.+)\.$/, "Screen $1 baad sleep ho jayegi."], [/^Screen sleep is off\.$/, "Screen sleep band hai."],
+    [/^Going to sleep\..*$/, "Sone ja rahi hoon. Naam bolkar ya tap karke jagaiye."],
+    [/^I can switch the light.*$/, "Main light, fan, automation aur screen sleep badal sakti hoon, aur room ki jaankari de sakti hoon."],
+    [/^Buzzer command sent\.$/, "Buzzer ko command bhej di."],
+    [/^It is (.+)\.$/, "Abhi $1 hua hai."], [/^Today is (.+)\.$/, "Aaj $1 hai."], [/^That is (.+)\.$/, "Jawab $1 hai."],
+    [/^I am SARA.*$/, "Main SARA hoon, aapki smart room assistant. Main room ke commands chalati hoon aur online cheezein dhoondh sakti hoon."], [/^Connect an ESP32 first\.$/, "Pehle ESP32 connect kijiye."],
+    [/^Live answers need an AI key.*$/, "Live jawab ke liye AI key chahiye. Settings mein AI brain mein daaliye. Room ke commands chalte rahenge."]
+  ];
+  function hing(t) {
+    if (settings.voiceLang !== "hi") return t;
+    for (var i = 0; i < HING.length; i++) if (HING[i][0].test(t)) return t.replace(HING[i][0], HING[i][1]);
+    return t;
+  }
+  function hinglishIn(t) {
+    return t
+      .replace(/\b(batti|bulb|tubelight)\b/g, "light").replace(/\bpankha\b/g, "fan")
+      .replace(/\b(chalu|shuru|jalao|jala do|on) (karo|kar do|kardo)\b/g, "on")
+      .replace(/\b(band|bujhao|bujha do|off) (karo|kar do|kardo)\b/g, "off")
+      .replace(/\b(chalu|jalao)\b/g, "on").replace(/\b(band|bujhao)\b/g, "off")
+      .replace(/\b(tez|badhao)\b/g, "faster").replace(/\b(dheema|ghatao)\b/g, "slower")
+      .replace(/\b(tapman|taapman|garmi)\b/g, "temperature").replace(/\bnami\b/g, "humidity")
+      .replace(/\bkamre ka haal\b/g, "room status");
+  }
+
+  /* ---------- ESP32 link ---------- */
+  var esp = { on: false, via: "", name: "", data: {}, seen: 0, port: null, writer: null, ble: null, rx: null, buf: "", demoT: null, alert: null, ackKey: null, muted: false, t0: 0 };
+  var NUS = "6e400001-b5a0-f393-e0a9-e50e24dcca9e", NUS_TX = "6e400003-b5a0-f393-e0a9-e50e24dcca9e", NUS_RX = "6e400002-b5a0-f393-e0a9-e50e24dcca9e";
+  var espLines = [];
+  var NOTE_TEXT = document.querySelector(".note").textContent;
+  function espMsg(t) { $("espMsg").textContent = t || ""; }
+  function espLogAdd(dir, t) {
+    espLines.push(dir + " " + t); if (espLines.length > 8) espLines.shift();
+    var b = $("espLog"); b.textContent = "";
+    espLines.forEach(function (l) {
+      var m = document.createElement("div"); m.className = "msg sara"; m.style.maxWidth = "100%"; m.style.fontFamily = "monospace"; m.style.fontSize = "12px"; m.textContent = l; b.appendChild(m);
+    });
+    b.scrollTop = b.scrollHeight;
+  }
+  function fmtUp(sec) { sec = Math.round(Number(sec) || 0); var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60); return h ? h + " h " + m + " min" : m ? m + " min " + (sec % 60) + " s" : sec + " s"; }
+  function renderEsp() {
+    var stale = esp.on && esp.via !== "demo" && Date.now() - esp.seen > 10000;
+    $("espStat").dataset.s = esp.on ? (stale ? "warn" : "on") : "off";
+    $("espState").textContent = esp.on ? ("Connected · " + esp.name + " · " + ({ ble: "Bluetooth", serial: "USB", demo: "demo" }[esp.via])) + (stale ? " · no data" : "") : "Disconnected";
+    $("espOff").hidden = !esp.on;
+    $("espScan").disabled = esp.on; $("espUsb").disabled = esp.on; $("espDemo").disabled = esp.on;
+    $("espDemoCard").hidden = esp.via !== "demo";
+    $("espAge").textContent = esp.on ? (esp.seen ? Math.round((Date.now() - esp.seen) / 1000) + " s since the last reading" : "Waiting for the first reading") : "Waiting for a connection";
+    var d = esp.data, box = $("espRows"); box.textContent = "";
+    function add(label, val, tag, cls) {
+      var r = document.createElement("div"); r.className = "rd";
+      var k = document.createElement("span"); k.className = "k"; k.textContent = label;
+      var v = document.createElement("span"); v.className = "v"; v.textContent = val;
+      if (tag) { var g = document.createElement("span"); g.className = "tag " + cls; g.textContent = tag; v.appendChild(g); }
+      r.appendChild(k); r.appendChild(v); box.appendChild(r);
+    }
+    function has(x) { return d[x] !== undefined && d[x] !== null && d[x] !== ""; }
+    add("Temperature", has("t") ? fmtT(Number(d.t)) : "—");
+    add("Humidity", has("h") ? Math.round(d.h) + "%" : "—");
+    add("Pressure", has("p") ? Math.round(d.p) + " hPa" : "—");
+    add("Ambient light", has("lux") ? Math.round(d.lux) + " lx" : "—");
+    var gl = has("gas") ? (d.gas < 150 ? ["Normal", "ok"] : d.gas < 300 ? ["Elevated", "warn"] : ["High", "bad"]) : null;
+    add("Gas / air quality", has("gas") ? String(Math.round(d.gas)) : "—", gl && gl[0], gl && gl[1]);
+    add("Motion (PIR)", has("pir") ? (Number(d.pir) ? "Detected" : "None") : "—");
+    if (has("rssi")) add("Signal strength", d.rssi + " dBm");
+    if (has("up")) add("ESP32 uptime", fmtUp(d.up));
+    var KNOWN = { t: 1, h: 1, p: 1, lux: 1, gas: 1, pir: 1, rssi: 1, up: 1, alert: 1, msg: 1, title: 1 };
+    Object.keys(d).forEach(function (k) { if (!KNOWN[k]) add(k, String(d[k])); });
+    add("Alert", esp.alert ? String(esp.alert).toUpperCase() : "None", esp.alert ? "Active" : "", esp.alert ? "bad" : "");
+    document.querySelector(".pill").textContent = esp.on ? "ESP32 live" : "Local online";
+    document.querySelector(".note").textContent = esp.on ? "Readings are coming from your ESP32" : NOTE_TEXT;
+  }
+  function isNum(x) { return x !== undefined && x !== null && x !== "" && isFinite(Number(x)); }
+  var ALERTS = {
+    gas: { title: "Gas level high", detail: "The gas sensor is above its safe level. Open a window and check for leaks.", read: function (d) { return isNum(d.gas) ? "Gas reading " + Math.round(d.gas) : ""; } },
+    fire: { title: "Fire or smoke warning", detail: "Smoke or heat detected near the sensor unit.", read: function (d) { return isNum(d.t) ? "Temperature " + fmtT(Number(d.t)) : ""; } },
+    temp: { title: "Room too hot", detail: "The temperature is above the ESP32 limit.", read: function (d) { return isNum(d.t) ? "Temperature " + fmtT(Number(d.t)) : ""; } },
+    motion: { title: "Motion detected", detail: "The PIR sensor saw movement in the room.", read: function () { return ""; } },
+    water: { title: "Water leak", detail: "The water sensor is wet.", read: function () { return ""; } }
+  };
+  var actx = null, beepT = null;
+  function beepOnce() {
+    try {
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      if (actx.state === "suspended") actx.resume();
+      var o = actx.createOscillator(), g = actx.createGain();
+      o.type = "square"; o.frequency.value = 880; g.gain.value = 0.08; o.connect(g); g.connect(actx.destination);
+      o.start(); o.stop(actx.currentTime + 0.25);
+    } catch (e) {}
+  }
+  function stopBeep() { clearInterval(beepT); beepT = null; }
+  function startBeep() { stopBeep(); if (esp.muted) return; beepOnce(); beepT = setInterval(beepOnce, 1200); }
+  function showAlert(key, d) {
+    key = String(key);
+    if (esp.ackKey === key) { esp.alert = key; return; }
+    var def = ALERTS[key.toLowerCase()] || { title: "ESP32 alert: " + key, detail: "The ESP32 reported an alert.", read: function () { return ""; } };
+    esp.alert = key;
+    $("alTitle").textContent = d.title || def.title;
+    $("alDetail").textContent = d.msg || def.detail;
+    $("alRead").textContent = def.read(d) || "";
+    $("alTime").textContent = "Received " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+    var al = $("alert"), was = !al.hidden;
+    al.hidden = false; wake();
+    if (!was) { esp.muted = false; startBeep(); speak((settings.voiceLang === "hi" ? "Savdhaan. " : "Warning. ") + (d.title || def.title)); }
+  }
+  function clearAlert() { $("alert").hidden = true; stopBeep(); esp.alert = null; esp.ackKey = null; }
+  $("alAck").addEventListener("click", function () { esp.ackKey = esp.alert; $("alert").hidden = true; stopBeep(); try { speechSynthesis.cancel(); } catch (e) {} espSend({ cmd: "ack" }); renderEsp(); });
+  $("alMute").addEventListener("click", function () { esp.muted = true; stopBeep(); try { speechSynthesis.cancel(); } catch (e) {} });
+  function handleEspData(o) {
+    Object.keys(o).forEach(function (k) { esp.data[k] = o[k]; });
+    esp.seen = Date.now();
+    if (isNum(o.t)) S.temp = Number(o.t);
+    if (isNum(o.h)) S.hum = Number(o.h);
+    if (isNum(o.p)) S.pres = Number(o.p);
+    if (isNum(o.lux)) S.lux = Number(o.lux);
+    if (o.pir !== undefined) S.present = !!Number(o.pir);
+    if (o.alert) showAlert(o.alert, o); else if ("alert" in o) clearAlert();
+    render(); renderEsp();
+  }
+  function feed(text) {
+    esp.buf += text;
+    var parts = esp.buf.split("\n"); esp.buf = parts.pop();
+    parts.forEach(function (line) {
+      line = line.trim(); if (!line) return;
+      try {
+        var o = JSON.parse(line);
+        if (o && typeof o === "object") {
+          var sensor = ["t", "h", "p", "lux", "gas", "pir", "alert", "rssi", "up"].some(function (k) { return k in o; });
+          if (sensor) handleEspData(o); else espLogAdd("←", line);
+        }
+      } catch (e) { espLogAdd("←", line); }
+    });
+  }
+  function espUp(via, name) {
+    esp.on = true; esp.via = via; esp.name = name; esp.seen = Date.now(); esp.data = {}; esp.ackKey = null; esp.buf = ""; esp.t0 = Date.now();
+    espMsg("Connected to " + name + ".");
+    toast("ESP32 connected"); renderEsp();
+  }
+  function espDown(msg) {
+    clearInterval(esp.demoT); esp.demoT = null;
+    esp.on = false; esp.via = ""; esp.ble = null; esp.rx = null; esp.port = null; esp.writer = null;
+    clearAlert(); espMsg(msg || "Disconnected."); renderEsp(); render();
+  }
+  function scanBle() {
+    if (!navigator.bluetooth) { espMsg("Bluetooth scanning is not available in this view. Open the page in Chrome on Android, or try the demo."); return; }
+    espMsg("Looking for devices…");
+    navigator.bluetooth.requestDevice({ filters: [{ services: [NUS] }, { namePrefix: "SARA" }, { namePrefix: "ESP32" }], optionalServices: [NUS] }).then(function (dev) {
+      espMsg("Connecting to " + (dev.name || "device") + "…");
+      dev.addEventListener("gattserverdisconnected", function () { if (esp.on) espDown("Bluetooth link lost."); });
+      return dev.gatt.connect().then(function (srv) { return srv.getPrimaryService(NUS); })
+        .then(function (svc) { return Promise.all([svc.getCharacteristic(NUS_TX), svc.getCharacteristic(NUS_RX)]); })
+        .then(function (ch) {
+          esp.ble = dev; esp.rx = ch[1];
+          ch[0].addEventListener("characteristicvaluechanged", function (e) { feed(new TextDecoder().decode(e.target.value)); });
+          return ch[0].startNotifications().then(function () { espUp("ble", dev.name || "ESP32"); });
+        });
+    }).catch(function (err) {
+      var n = err && err.name;
+      espMsg(n === "NotFoundError" ? "No device was picked." : n === "SecurityError" ? "This view blocks Bluetooth. Open the page in Chrome on Android, or try the demo." : "Could not connect: " + ((err && err.message) || err));
+    });
+  }
+  function connectSerial() {
+    if (!navigator.serial) { espMsg("USB connection is not available in this view. Open the page in Chrome on a computer, or try the demo."); return; }
+    navigator.serial.requestPort().then(function (port) {
+      return port.open({ baudRate: 115200 }).then(function () {
+        esp.port = port; esp.writer = port.writable.getWriter(); espUp("serial", "ESP32 (USB)");
+        var dec = new TextDecoderStream(); port.readable.pipeTo(dec.writable).catch(function () {});
+        var rd = dec.readable.getReader();
+        (function loop() {
+          rd.read().then(function (r) { if (r.done) { if (esp.on) espDown("USB link closed."); return; } feed(r.value); loop(); })
+            .catch(function () { if (esp.on) espDown("USB link lost."); });
+        })();
+      });
+    }).catch(function (err) {
+      var n = err && err.name;
+      espMsg(n === "NotFoundError" ? "No port was picked." : n === "SecurityError" ? "This view blocks USB access. Open the page in Chrome on a computer, or try the demo." : "Could not connect: " + ((err && err.message) || err));
+    });
+  }
+  function disconnect() {
+    var via = esp.via;
+    try {
+      if (via === "ble" && esp.ble && esp.ble.gatt.connected) esp.ble.gatt.disconnect();
+      if (via === "serial") { if (esp.writer) esp.writer.releaseLock(); if (esp.port) esp.port.close(); }
+    } catch (e) {}
+    espDown("Disconnected.");
+  }
+  function espSend(obj) {
+    if (!esp.on) return false;
+    var line = JSON.stringify(obj); espLogAdd("→", line);
+    var bytes = new TextEncoder().encode(line + "\n");
+    try {
+      if (esp.via === "ble" && esp.rx) {
+        var i = 0;
+        (function next() { if (i >= bytes.length) return; var chunk = bytes.slice(i, i + 20); i += 20; esp.rx.writeValue(chunk).then(next).catch(function () { espMsg("Send failed."); }); })();
+      } else if (esp.via === "serial" && esp.writer) {
+        esp.writer.write(bytes).catch(function () { espMsg("Send failed."); });
+      } else if (esp.via === "demo") {
+        setTimeout(function () { espLogAdd("←", '{"ok":true}'); }, 300);
+      }
+    } catch (e) { espMsg("Send failed."); }
+    return true;
+  }
+  function startDemo() {
+    espUp("demo", "Demo ESP32");
+    var b = { t: 29.2, h: 58, p: 1007, lux: 210, gas: 110, pir: 1 };
+    function tick() {
+      b.t += (Math.random() - 0.5) * 0.2; b.h += (Math.random() - 0.5) * 0.6; b.p += (Math.random() - 0.5) * 0.2;
+      b.lux += (Math.random() - 0.5) * 8; b.gas = Math.max(60, b.gas + (Math.random() - 0.5) * 6); b.pir = Math.random() < 0.85 ? 1 : 0;
+      handleEspData({ t: +b.t.toFixed(1), h: Math.round(b.h), p: Math.round(b.p), lux: Math.round(b.lux), gas: Math.round(b.gas), pir: b.pir, rssi: -52, up: Math.round((Date.now() - esp.t0) / 1000) });
+    }
+    tick(); esp.demoT = setInterval(tick, 2000);
+  }
+  $("espScan").addEventListener("click", scanBle);
+  $("espUsb").addEventListener("click", connectSerial);
+  $("espDemo").addEventListener("click", startDemo);
+  $("espOff").addEventListener("click", disconnect);
+  $("demoAlertBtn").addEventListener("click", function () {
+    var k = $("demoAlertKey").value, o = { alert: k };
+    if (k === "gas") o.gas = 420; if (k === "temp") o.t = 41.5; if (k === "fire") o.t = 52.3;
+    handleEspData(o);
+  });
+  $("demoClearBtn").addEventListener("click", function () { handleEspData({ alert: "" }); });
+  $("espForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var v = $("espCmd").value.trim(); if (!v) return;
+    if (!esp.on) { espMsg("Connect an ESP32 first."); return; }
+    var o;
+    if (v.charAt(0) === "{") { try { o = JSON.parse(v); } catch (x) { espMsg("That is not valid JSON."); return; } } else o = { cmd: v };
+    espSend(o); $("espCmd").value = "";
+  });
+  [["Light on", { cmd: "light", on: 1 }], ["Light off", { cmd: "light", on: 0 }], ["Buzzer test", { cmd: "buzzer", on: 1 }], ["Ping", { cmd: "ping" }]].forEach(function (q) {
+    var b = document.createElement("button"); b.type = "button"; b.className = "chip"; b.textContent = q[0];
+    b.addEventListener("click", function () { if (!esp.on) { espMsg("Connect an ESP32 first."); return; } espSend(q[1]); });
+    $("espQuick").appendChild(b);
+  });
+  setInterval(function () { if (!$("v-device").hidden) renderEsp(); }, 1000);
+  renderEsp();
+
+  /* ---------- Microphone without Claude: the phone's own speech recognition ---------- */
+  function srShim(SR) {
+    var rec = new SR(), h = { p: null, f: null, s: null }, want = false;
+    rec.continuous = true; rec.interimResults = true;
+    rec.onresult = function (e) {
+      for (var i = e.resultIndex; i < e.results.length; i++) {
+        var r = e.results[i], text = r[0].transcript;
+        if (r.isFinal) { if (h.f) h.f({ text: text }); } else if (h.p) h.p({ text: text });
+      }
+    };
+    rec.onstart = function () { if (h.s) h.s({ state: "listening" }); };
+    rec.onend = function () { if (h.s) h.s({ state: "idle", reason: want ? "ended" : "viewer_stopped" }); };
+    rec.onerror = function (e) {
+      if (e.error === "not-allowed" || e.error === "service-not-allowed") { want = false; heard.denied = true; if (h.s) h.s({ state: "idle", reason: "viewer_stopped" }); }
+    };
+    return {
+      start: function () { want = true; rec.lang = settings.voiceLang === "hi" ? "hi-IN" : "en-IN"; try { rec.start(); } catch (e) {} return Promise.resolve(); },
+      stop: function () { want = false; try { rec.stop(); } catch (e) {} return Promise.resolve(); },
+      onPartial: function (f) { h.p = f; }, onFinal: function (f) { h.f = f; }, onState: function (f) { h.s = f; }
+    };
+  }
+
+  /* ---------- AI brain: own key, live web search ---------- */
+  var ai = { provider: "auto", key: "", model: "" };
+  try { var rawAi = localStorage.getItem("sara.ai"); if (rawAi) ai = Object.assign(ai, JSON.parse(rawAi)); } catch (e) {}
+  function aiProvider() {
+    if (ai.provider !== "auto") return ai.provider;
+    return /^sk-ant/.test(ai.key) ? "anthropic" : "gemini";
+  }
+  function useApi() {
+    if (!ai.key) return false;
+    if (ai.provider === "auto") return Boolean(window.__j2Bridge || !(window.claude && window.claude.use));
+    return true;
+  }
+  function chk(r) {
+    if (!r.ok) return r.text().then(function (t) { throw new Error("HTTP " + r.status + " " + t.slice(0, 160)); });
+    return r.json();
+  }
+  function callGemini(prompt) {
+    var model = ai.model || "gemini-2.5-flash";
+    return fetch("https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(model) + ":generateContent", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "x-goog-api-key": ai.key },
+      body: JSON.stringify({ contents: [{ role: "user", parts: [{ text: prompt }] }], tools: [{ google_search: {} }] })
+    }).then(chk).then(function (j) {
+      var c = j.candidates && j.candidates[0], parts = (c && c.content && c.content.parts) || [];
+      return parts.map(function (x) { return x.text || ""; }).join("").trim();
+    });
+  }
+  function callAnthropic(prompt) {
+    return fetch("https://api.anthropic.com/v1/messages", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "x-api-key": ai.key, "anthropic-version": "2023-06-01", "anthropic-dangerous-direct-browser-access": "true" },
+      body: JSON.stringify({ model: ai.model || "claude-3-5-haiku-latest", max_tokens: 400, tools: [{ type: "web_search_20250305", name: "web_search", max_uses: 3 }], messages: [{ role: "user", content: prompt }] })
+    }).then(chk).then(function (j) {
+      return (j.content || []).filter(function (b) { return b.type === "text"; }).map(function (b) { return b.text; }).join("").trim();
+    });
+  }
+  function callAI(prompt) { return aiProvider() === "anthropic" ? callAnthropic(prompt) : callGemini(prompt); }
+  function buildPrompt(q) {
+    var hist = log.slice(-8, -2).map(function (m) { return (m.who === "me" ? "User: " : "SARA: ") + m.text; }).join("\n");
+    return "You are SARA, a smart room assistant on a phone, like Alexa or Google Assistant. Answer in at most two short plain-text sentences, with no markdown, because your answer is read aloud. " +
+      (settings.voiceLang === "hi" ? "Reply in Hinglish: Hindi written in English letters. " : "") +
+      "Room now: " + fmtT(S.temp) + ", humidity " + Math.round(S.hum) + "%, pressure " + Math.round(S.pres) + " hPa, light " + (light.on ? "on" : "off") + ", fan " + (fan.on ? fan.speed + "%" : "off") + ". " +
+      "Local date and time: " + new Date().toString() + ". " +
+      "Search the web for anything live such as weather, news, scores, prices or travel. If you cannot get live data, say so plainly instead of guessing. " +
+      (hist ? "Recent conversation:\n" + hist + "\n" : "") + "Question: " + q;
+  }
+  function askApi(q) {
+    say("sara", "Checking that for you…");
+    callAI(buildPrompt(q)).then(function (t) {
+      log.pop(); reply(t || "I have no answer for that.");
+    }).catch(function (err) {
+      log.pop(); reply("I could not reach the AI service. Check your key and your internet connection.");
+      $("aiStatus").textContent = String((err && err.message) || err).slice(0, 140);
+    });
+  }
+  $("aiProv").value = ai.provider; $("aiKey").value = ai.key; $("aiModel").value = ai.model;
+  function readAi() { ai.provider = $("aiProv").value; ai.key = $("aiKey").value.trim(); ai.model = $("aiModel").value.trim(); }
+  $("aiSave").addEventListener("click", function () {
+    readAi();
+    try { localStorage.setItem("sara.ai", JSON.stringify(ai)); } catch (e) {}
+    $("aiStatus").textContent = ai.key ? "Saved on this device." : "Key removed.";
+    toast(ai.key ? "AI key saved" : "AI key removed");
+  });
+  $("aiTest").addEventListener("click", function () {
+    readAi();
+    if (!ai.key) { $("aiStatus").textContent = "Enter a key first."; return; }
+    $("aiStatus").textContent = "Testing…";
+    callAI("Reply with the single word OK.").then(function (t) { $("aiStatus").textContent = t ? "Working. The service replied." : "Connected, but the reply was empty."; })
+      .catch(function (err) { $("aiStatus").textContent = String((err && err.message) || err).slice(0, 140); });
+  });
+  try { if (screen.orientation && screen.orientation.lock) screen.orientation.lock("landscape").catch(function () {}); } catch (e) {}
+  render(); earState(); initVoice();
+})();
+</script>
+
+<script>
+
+</body>
+</html>
